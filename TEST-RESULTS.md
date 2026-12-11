@@ -11,7 +11,7 @@ Checked 11 December 2026 in a disposable local installation. The live client sit
 | Real WordPress integration assertions                     | 13 passed                                                    |
 | Firefox responsive browser regressions                    | 12 passed across desktop, tablet and mobile                  |
 | Scoped open-menu axe check                                | No serious/critical violations in the three tested viewports |
-| npm runtime dependency audit                              | No vulnerabilities; runtime npm dependencies are not shipped |
+| npm dependency audit (including development tools)                              | No vulnerabilities; runtime npm dependencies are not shipped |
 
 ## Integration assertions
 

@@ -54,13 +54,29 @@ test('product prose is one full-width flow with an unbroken price', async ({ pag
 	expect(metrics.width).toBeGreaterThan(0.94);
 	const price = page.locator('.summary .price .woocommerce-Price-amount').first();
 	await expect(price).toBeVisible();
-	expect(
-		await price.evaluate((el) => {
-			const r = document.createRange();
-			r.selectNodeContents(el);
-			return r.getClientRects().length;
-		}),
-	).toBeLessThanOrEqual(3);
+	const alignment = await price.evaluate((el) => {
+		const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+		let currency, number, node;
+		while ((node = walker.nextNode())) {
+			const sign = node.textContent.indexOf('€');
+			const digit = node.textContent.search(/\d/);
+			for (const [offset, kind] of [
+				[sign, 'currency'],
+				[digit, 'number'],
+			]) {
+				if (offset < 0) continue;
+				const range = document.createRange();
+				range.setStart(node, offset);
+				range.setEnd(node, offset + 1);
+				if (kind === 'currency') currency = range.getBoundingClientRect().top;
+				else if (number === undefined) number = range.getBoundingClientRect().top;
+			}
+		}
+		return { currency, number };
+	});
+	expect(Number.isFinite(alignment.currency)).toBe(true);
+	expect(Number.isFinite(alignment.number)).toBe(true);
+	expect(Math.abs(alignment.currency - alignment.number)).toBeLessThan(2);
 });
 test('reduced motion keeps release links available to keyboard users', async ({ page }) => {
 	await page.emulateMedia({ reducedMotion: 'reduce' });
