@@ -62,8 +62,9 @@ jobs:
           wp config set DISABLE_WP_CRON true --raw --path=/tmp/jts-wordpress
           wp core install --path=/tmp/jts-wordpress --url=http://127.0.0.1:8088 --title=Jahson --admin_user=reviewer --admin_password=disposable-ci-only --admin_email=reviewer@example.test --skip-email
           ln -s "$GITHUB_WORKSPACE" /tmp/jts-wordpress/wp-content/themes/jahson-scientist
+          wp theme activate jahson-scientist --skip-plugins --skip-themes --path=/tmp/jts-wordpress
           wp plugin install woocommerce the-events-calendar mailchimp-for-wp --activate --path=/tmp/jts-wordpress
-          wp theme activate jahson-scientist --path=/tmp/jts-wordpress
+          wp eval 'if (!function_exists("jts_data")) { WP_CLI::error("The activated theme did not bootstrap."); }' --path=/tmp/jts-wordpress
           JTS_ALLOW_DEMO_IMPORT=1 wp eval-file tools/seed-demo.php --path=/tmp/jts-wordpress
       - name: WordPress integration assertions
         run: JTS_WP_PATH=/tmp/jts-wordpress php tests/php/run.php
