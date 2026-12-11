@@ -26,3 +26,34 @@
 .editor-styles-wrapper .wp-block {
   max-width: 1200px;
 }
+
+.jts-editor-media-controls {
+  padding: 14px;
+  background: #fff;
+  color: #1e1e1e;
+  border-bottom: 1px solid #ccc;
+}
+
+.jts-editor-media-controls > p:first-child {
+  font-weight: 600;
+  margin-top: 0;
+}
+
+.jts-editor-media-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.jts-editor-media-thumbnail {
+  width: 96px;
+  height: 64px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.jts-editor-media-item strong {
+  display: block;
+  margin-bottom: 6px;
+}

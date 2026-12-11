@@ -2,7 +2,7 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit();
 }
-define( 'JTS_VERSION', '1.3.1' );
+define( 'JTS_VERSION', '1.3.2' );
 foreach (
 	array(
 		'core',

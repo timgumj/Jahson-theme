@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.2
+
+- Add visible, labelled image and background controls above each section preview.
+- Support CSS-only section backgrounds and video posters through the Media Library.
+- Refresh previews after replacements and external block changes, including undo/redo.
+- Preserve section structure, responsive styling and existing page assignments.
+- Add browser regression tests for media replacement and safe HTML persistence.
+
 ## 1.3.1
 
 - Keep WooCommerce notices below the fixed header and in the content stacking layer.

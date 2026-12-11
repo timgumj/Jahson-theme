@@ -1,4 +1,8 @@
-# Verification report — 1.3.1
+# Verification report — 1.3.2
+
+The section-media DOM regression suite passes four Firefox tests: replacing a background image while retaining text/links, saving a CSS-only background, replacing a video poster without changing its source, and rejecting stale selections/invalid URLs. SCSS/JavaScript build, ESLint, Stylelint, formatting and the two animation unit tests also pass. These are isolated browser DOM checks, not a new end-to-end WordPress admin test; the live site was not modified.
+
+## Previous verification — 1.3.1
 
 The 1.3.1 regression checks exercise a real add-to-basket action and verify the resulting notice sits below the fixed header on desktop, tablet and mobile. Font loading is checked in each viewport, and the PHP integration runner verifies original-font selection before the public fallback. The supplied theme screenshot is used in the repository README.
 

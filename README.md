@@ -1,51 +1,80 @@
-# Jahson the Scientist — custom WordPress theme
+# Jahson the Scientist
 
-A bespoke artist website combining editorial typography, scroll-driven music discovery, a WooCommerce store, live events and newsletter signup. Built with PHP templates, Gutenberg, SCSS and vanilla JavaScript; no page builder.
+**Custom WordPress development for an independent artist — music, live events, editorial content and commerce.**
 
-[Live client website](https://jahsonthescientist.com/) · [Architecture](docs/architecture.md) · [Local setup](docs/development.md) · [Implementation case study](docs/case-study.md) · [Test evidence](TEST-RESULTS.md)
+[View the live website ↗](https://jahsonthescientist.com/) · [Implementation case study](docs/case-study.md) · [Architecture](docs/architecture.md) · [Code walkthrough](#inside-the-implementation)
 
-![Jahson WordPress theme](docs/media/jahson-theme.webp)
+![Jahson the Scientist — project identity](screenshot.png)
 
-## Start reviewing here
+## The brief
 
-| Concern                                             | Implementation                                                                                                         |
-| --------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| WordPress lifecycle and assets                      | [`functions.php`](functions.php), [`inc/core.php`](inc/core.php)                                                       |
-| Editable designs and live data blocks               | [`blocks/`](blocks/), [`inc/editor.php`](inc/editor.php)                                                               |
-| Native product queries, purchase hooks and basket   | [`inc/commerce.php`](inc/commerce.php), [`woocommerce/`](woocommerce/)                                                 |
-| Nonce-protected import, page assignment and backups | [`inc/setup.php`](inc/setup.php)                                                                                       |
-| Accessible menu and reduced-motion gallery          | [`src/scripts/lib/navigation.js`](src/scripts/lib/navigation.js), [`src/scripts/releases.js`](src/scripts/releases.js) |
-| Responsive component styles                         | [`src/styles/`](src/styles/)                                                                                           |
-| Newsletter adapter and typography controls          | [`inc/newsletter.php`](inc/newsletter.php), [`inc/typography.php`](inc/typography.php)                                 |
+Create a distinctive artist website with large editorial typography, expressive motion and a straightforward WordPress editing workflow. Bring music, artwork, performances, news and shopping into one coherent experience while preserving the existing site's content and plugin integrations.
 
-## Install
+**My role:** design adaptation, responsive frontend implementation, custom WordPress theme development, Gutenberg editing, plugin integration and migration tooling. Built by **Julius Timgum / ZORA Web Design**, with AI-assisted development and review. The visual direction was adapted from a client-supplied reference; [asset and design attribution](ASSETS.md) is documented separately.
 
-Use a staging copy first. PHP 8.1+ and WordPress 6.6+ are required. Install WooCommerce, The Events Calendar and MC4WP separately for their respective features.
+**Stack:** PHP · WordPress · Gutenberg · theme.json · SCSS · vanilla JavaScript · WooCommerce · The Events Calendar · MC4WP · esbuild · GitHub Actions
 
-1. Download the **installable-theme** artifact from a successful [Theme quality workflow run](https://github.com/timgumj/Jahson-theme/actions), extract its inner theme ZIP, or build it using the commands below. GitHub's automatic source ZIP includes development files and is not the recommended upload package.
-2. In WordPress, choose **Appearance → Themes → Add New → Upload Theme** and upload the theme ZIP. Activate it. Activation does not import content.
-3. Open **Appearance → Jahson Setup**. Assign designs to pages and review the optional import choices. Replacing existing content requires selecting the replacement checkbox; backups retain the last ten replacements.
-4. Open **Appearance → Newsletter** and choose the existing MC4WP form. The connection, audience, confirmation and delivery remain managed by MC4WP/Mailchimp.
-5. Set the primary menu and review **Appearance → Jahson Typography** for responsive text sizes. Keep existing WooCommerce payment and download settings.
+## An interactive artist experience
 
-The repository includes an open-source display-font fallback. See [asset rights and local font configuration](ASSETS.md). The live client site may use its licensed original font and may be running a different release.
+Oversized headings, textured typography and a one-letter hero loop establish the visual identity. A scroll-driven releases gallery reveals music and artwork, then settles into a browsable collection. Desktop hover previews make music and event lists more visual; touch layouts use direct navigation instead.
 
-## Develop
+The shared navigation handles keyboard focus, Escape and focus restoration. Reduced-motion mode exposes the releases as a settled gallery with usable keyboard links. Hype Mode changes the treatment of images and video while retaining the surrounding interface.
 
-```sh
-npm ci
-composer install
-npm run check
-composer lint
-npm run package
-```
+[Explore the interaction code →](src/scripts/) · [Responsive styles →](src/styles/)
 
-The installable archive is `dist/jahson-scientist-1.3.1.zip`. Node 22+, Composer 2 and Python 3 are needed for development/packaging; none is required on the production server. Compiled assets are committed so WordPress can load the theme without running a build.
+## A store built around WooCommerce
 
-Use `npm run build` after editing `src/`. Integration and browser test instructions are in [development.md](docs/development.md). GitHub Actions runs source checks and a disposable WordPress integration/browser suite.
+The product presentation is custom; purchasing remains native. WooCommerce owns product records, variations, stock, basket state, checkout, orders and downloads. The catalog uses its prepared archive query rather than running a competing product query.
 
-## Project context
+A product-layout regression became a specific engineering case study: inherited paragraph styles split descriptions into apparent columns. The fix scopes card styles, restores normal text flow and adds browser assertions for full-width prose and price alignment. Basket feedback is also checked against the fixed header.
 
-Created for Jahson the Scientist, translating a supplied editorial website reference into a custom artist experience and iterating with client feedback. The project includes design adaptation, responsive layouts, animation, content migration and WordPress/plugin integration. It was developed with AI assistance; the case study explains the implementation decisions and validation rather than presenting a fabricated development history.
+[WooCommerce integration →](inc/commerce.php) · [Product template →](woocommerce/content-single-product.php) · [Regression tests →](tests/browser/theme.spec.mjs)
 
-Code is GPL-2.0-or-later. Client photography, artwork and branding retain their owners' rights; see [ASSETS.md](ASSETS.md).
+## Editing without a page builder
+
+![Jahson registered as a custom theme in WordPress](docs/media/jahson-theme.webp)
+
+_The custom theme inside WordPress. Page content, products, events and newsletter forms remain managed through their respective WordPress screens._
+
+The **Jahson Designed Section** block preserves the bespoke layout while providing visual previews, direct text editing and labelled media controls. Section images, backgrounds and video posters can be replaced through the Media Library without editing HTML. Existing blocks retain their identifiers and saved content format.
+
+A separate **Jahson Event List** block is server-rendered, so it displays current event records instead of saving dates into the page. Typography controls expose desktop, tablet and mobile text sizes. Newsletter placements render existing MC4WP forms and retain their connection and confirmation handling.
+
+[Gutenberg blocks →](blocks/) · [Section editor →](src/scripts/section-editor.js) · [Editing guide →](docs/newsletter-and-editing.md)
+
+## Migrating an existing website
+
+Theme activation does not import content. The setup screen assigns designs to WordPress pages, preserves page IDs and unrelated metadata, and makes replacement an explicit choice. Replacement saves a restorable backup; duplicate page assignments are rejected. Product examples are optional drafts and never include paid download files or payment credentials.
+
+This keeps a theme update separate from a content migration and lets the work be reviewed on staging first.
+
+[Importer and restore handling →](inc/setup.php)
+
+## Inside the implementation
+
+| Review area                                       | Starting point                                                         |
+| ------------------------------------------------- | ---------------------------------------------------------------------- |
+| Theme lifecycle, URL resolution and asset loading | [`functions.php`](functions.php), [`inc/core.php`](inc/core.php)       |
+| Gutenberg metadata and server-rendered blocks     | [`blocks/`](blocks/), [`inc/editor.php`](inc/editor.php)               |
+| Keyboard navigation and modal behavior            | [`src/scripts/lib/navigation.js`](src/scripts/lib/navigation.js)       |
+| Scroll animation as testable, reusable logic      | [`src/scripts/lib/release-scene.js`](src/scripts/lib/release-scene.js) |
+| Saved image and background replacement            | [`src/scripts/lib/section-media.js`](src/scripts/lib/section-media.js) |
+| Responsive component styling                      | [`src/styles/`](src/styles/)                                           |
+| Existing newsletter integration                   | [`inc/newsletter.php`](inc/newsletter.php)                             |
+| Integration and browser verification              | [`tests/`](tests/), [verification report](TEST-RESULTS.md)             |
+
+## Quality and development workflow
+
+Readable SCSS and JavaScript source compile into committed runtime assets. Lockfiles make dependency installation repeatable. CI checks the build, JavaScript and stylesheet linting, formatting, WordPress PHP conventions, generated-file consistency, and WordPress/browser regressions.
+
+Verification covers importer safeguards, native plugin output, keyboard interaction, reduced motion, product-description flow and media replacement. The [test report](TEST-RESULTS.md) states the environments, actual results and remaining review boundaries; it does not claim whole-site accessibility certification or untested browser coverage.
+
+Bundled JPEG files were reduced by approximately **38%** through resizing and optimized progressive encoding. This is a measured asset-size reduction, not a claimed page-speed score.
+
+[Build and local verification →](docs/development.md) · [Architecture and data boundaries →](docs/architecture.md)
+
+## About this repository
+
+This repository documents a real client implementation and provides code for technical review. The live client installation may use a different release and separately licensed assets. Code is GPL-2.0-or-later; client photography, artwork and branding retain their owners' rights. See [ASSETS.md](ASSETS.md).
+
+**[Julius Timgum — ZORA Web Design, Vienna ↗](https://www.zorawebdesign.com/)**

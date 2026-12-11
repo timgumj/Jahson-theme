@@ -10,7 +10,7 @@ Placements also support `[jahson_newsletter]` and `[jahson_newsletter name="yes"
 
 ## Page editing
 
-Use **Pages → Edit**. The Jahson Designed Section block provides a visual preview: edit its text or replace an image with the WordPress Media Library. Use its HTML mode only for structural changes. Use ordinary Posts, Products and Events screens for records that populate dynamic lists.
+Use **Pages → Edit**. Select the Jahson Designed Section block, using List View if helpful. A **Section images & backgrounds** panel appears above its visual preview. Find the thumbnail labelled **Section background image**, click **Change background image**, choose an image from the Media Library, and save/update the page. Other images have a **Replace image** button; videos have **Change video poster**, which changes the placeholder without replacing the video. This works with existing section blocks and requires no reimport. Text remains editable in the visual preview. Use its HTML mode only for structural changes. Use ordinary Posts, Products and Events screens for records that populate dynamic lists.
 
 The Jahson Event List block is available in the block inserter. Choose its event count in the block settings; the frontend reads live The Events Calendar data rather than saved example dates.
 

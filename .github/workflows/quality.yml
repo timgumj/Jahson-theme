@@ -24,11 +24,6 @@ jobs:
       - run: composer lint
       - name: Check committed build output
         run: git diff --exit-code -- assets
-      - run: npm run package
-      - uses: actions/upload-artifact@v6
-        with:
-          name: installable-theme
-          path: dist/*.zip
   wordpress:
     runs-on: ubuntu-24.04
     services:
@@ -73,6 +68,7 @@ jobs:
           php -S 127.0.0.1:8088 -t /tmp/jts-wordpress > /tmp/jts-server.log 2>&1 &
           for attempt in 1 2 3 4 5; do curl -fsS http://127.0.0.1:8088/ >/dev/null && break || sleep 1; done
           npm run test:browser
+          npm run test:editor
       - uses: actions/upload-artifact@v6
         if: always()
         with:
