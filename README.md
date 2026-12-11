@@ -4,7 +4,7 @@ A bespoke artist website combining editorial typography, scroll-driven music dis
 
 [Live client website](https://jahsonthescientist.com/) · [Architecture](docs/architecture.md) · [Local setup](docs/development.md) · [Implementation case study](docs/case-study.md) · [Test evidence](TEST-RESULTS.md)
 
-![Jahson homepage](screenshot.png)
+![Jahson WordPress theme](docs/media/jahson-theme.webp)
 
 ## Start reviewing here
 
@@ -40,7 +40,7 @@ composer lint
 npm run package
 ```
 
-The installable archive is `dist/jahson-scientist-1.3.0.zip`. Node 22+, Composer 2 and Python 3 are needed for development/packaging; none is required on the production server. Compiled assets are committed so WordPress can load the theme without running a build.
+The installable archive is `dist/jahson-scientist-1.3.1.zip`. Node 22+, Composer 2 and Python 3 are needed for development/packaging; none is required on the production server. Compiled assets are committed so WordPress can load the theme without running a build.
 
 Use `npm run build` after editing `src/`. Integration and browser test instructions are in [development.md](docs/development.md). GitHub Actions runs source checks and a disposable WordPress integration/browser suite.
 

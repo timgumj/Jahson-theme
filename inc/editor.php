@@ -54,7 +54,7 @@ function jts_editor_assets() {
 		'JTS_EDITOR',
 		array(
 			'assets'     => get_template_directory_uri() . '/assets/',
-			'typography' => jts_typography_css(),
+			'typography' => jts_display_font_css() . jts_typography_css(),
 			'home'       => home_url( '/' ),
 			'block'      => jts_block_metadata( 'designed-section' ),
 			'css'        => array(
@@ -77,6 +77,7 @@ function jts_editor_assets() {
 		jts_block_metadata( 'event-list' ),
 	);
 	wp_enqueue_style( 'jts-editor', jts_asset( 'editor.css' ), array(), JTS_VERSION );
+	wp_add_inline_style( 'jts-editor', jts_display_font_css() );
 }
 add_action( 'enqueue_block_editor_assets', 'jts_editor_assets' );
 function jts_block_metadata( $name ) {

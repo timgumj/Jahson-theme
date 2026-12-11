@@ -1,6 +1,6 @@
 {
 	"name": "jahson-scientist-theme",
-	"version": "1.3.0",
+	"version": "1.3.1",
 	"private": true,
 	"description": "Custom WordPress editorial theme — source, integration tests and reproducible releases.",
 	"type": "module",

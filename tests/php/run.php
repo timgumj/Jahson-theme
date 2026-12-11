@@ -84,7 +84,9 @@ try {
 		is_array(jts_data('missing-fixture')),
 		'Missing bundled data returns a safe array',
 	);
-	if (function_exists('tribe_create_event')) {
+$font_file = is_readable(get_template_directory().'/assets/local/gt-cb.ttf') ? 'local/gt-cb.ttf' : (is_readable(get_template_directory().'/assets/gt-cb.ttf') ? 'gt-cb.ttf' : 'condensed.ttf');
+ jts_assert_test(str_ends_with(jts_display_font_url(), '/assets/'.$font_file), 'Display font selects the original client file before the public fallback');
+ 	if (function_exists('tribe_create_event')) {
 		$event = tribe_events()
 			->set_args([
 				'title' => 'JTS event integration fixture',

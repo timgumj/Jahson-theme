@@ -1,4 +1,8 @@
-# Verification report — 1.3.0
+# Verification report — 1.3.1
+
+The 1.3.1 regression checks exercise a real add-to-basket action and verify the resulting notice sits below the fixed header on desktop, tablet and mobile. Font loading is checked in each viewport, and the PHP integration runner verifies original-font selection before the public fallback. The supplied theme screenshot is used in the repository README.
+
+## Previous verification — 1.3.0
 
 Checked 11 December 2026 in a disposable local installation. The live client site was not modified.
 

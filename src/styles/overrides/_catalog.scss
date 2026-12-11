@@ -558,3 +558,24 @@
 	max-width: none !important;
 	margin-top: 0 !important;
 }
+
+/* Keep commerce feedback in the content layer, below the fixed navigation. */
+#main-content {
+	isolation: isolate;
+}
+.woocommerce-notices-wrapper,
+.woocommerce-message,
+.woocommerce-info,
+.woocommerce-error {
+	position: relative;
+	z-index: 1;
+	scroll-margin-top: calc(var(--site-header-height, 58px) + 60px);
+}
+.single-product .jts-woo-content > .woocommerce-notices-wrapper:has(> *) {
+	padding-top: calc(var(--site-header-height, 58px) + 64px);
+	padding-right: 3vw;
+	padding-left: 3vw;
+}
+.admin-bar.single-product .jts-woo-content > .woocommerce-notices-wrapper:has(> *) {
+	padding-top: calc(var(--site-header-height, 58px) + 110px);
+}

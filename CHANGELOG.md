@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.1
+
+- Keep WooCommerce notices below the fixed header and in the content stacking layer.
+- Restore original display-font selection on the frontend and in editor previews.
+- Update the repository image with the supplied WordPress theme screenshot.
+
 ## 1.3.0
 
 - Add editable SCSS and modular JavaScript source with reproducible builds and locked dependencies.

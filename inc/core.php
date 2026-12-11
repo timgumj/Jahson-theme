@@ -39,6 +39,19 @@ function jts_data( $name ) {
 	}
 	return $cache[ $name ];
 }
+/** Resolve the original client display font before the public fallback. */
+function jts_display_font_url() {
+	foreach ( array( 'local/gt-cb.ttf', 'gt-cb.ttf', 'condensed.ttf' ) as $file ) {
+		if ( is_readable( get_template_directory() . '/assets/' . $file ) ) {
+			return jts_asset( $file ); }
+	}
+	return '';
+}
+/** Use one face definition so the fallback cannot shadow the client font. */
+function jts_display_font_css() {
+	$url = jts_display_font_url();
+	return $url ? "@font-face{font-family:'GT CB';src:url('" . esc_url( $url ) . "') format('truetype');font-style:normal;font-weight:100 900;font-display:swap;}" : '';
+}
 function jts_asset( $path ) {
 	return get_template_directory_uri() . '/assets/' . ltrim( $path, '/' );
 }
@@ -159,6 +172,7 @@ function jts_assets() {
 		wp_enqueue_style( 'jts-' . $name, jts_asset( $name . '.css' ), $previous, JTS_VERSION );
 		$previous = array( 'jts-' . $name );
 	}
+	wp_add_inline_style( 'jts-site', jts_display_font_css() );
 	if ( is_front_page() ) {
 		wp_enqueue_style( 'jts-home', jts_asset( 'home.css' ), array( 'jts-site' ), JTS_VERSION );
 	}

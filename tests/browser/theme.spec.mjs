@@ -96,3 +96,23 @@ test('navigation has no serious or critical axe violations', async ({ page }) =>
 	);
 	expect(violations).toEqual([]);
 });
+
+test('add-to-basket feedback stays below the fixed header', async ({ page }) => {
+	await page.goto('/?post_type=product&name=description-regression-fixture', {
+		waitUntil: 'domcontentloaded',
+	});
+	await page.locator('button.single_add_to_cart_button').click();
+	const notice = page.locator('.woocommerce-message').first();
+	await expect(notice).toBeVisible();
+	const header = await page.locator('.unified-header').boundingBox();
+	const box = await notice.boundingBox();
+	expect(box.y).toBeGreaterThanOrEqual(header.y + header.height + 8);
+	await expect(notice.locator('a')).toBeVisible();
+});
+test('the display font loads as a webfont', async ({ page }) => {
+	await page.goto('/', { waitUntil: 'domcontentloaded' });
+	const faces = await page.evaluate(async () =>
+		(await document.fonts.load('900 80px "GT CB"')).map((face) => face.status),
+	);
+	expect(faces).toEqual(['loaded']);
+});
