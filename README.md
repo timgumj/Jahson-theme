@@ -30,19 +30,73 @@ A product-layout regression became a specific engineering case study: inherited 
 
 [WooCommerce integration →](inc/commerce.php) · [Product template →](woocommerce/content-single-product.php) · [Regression tests →](tests/browser/theme.spec.mjs)
 
+## The theme inside WordPress
+
+![Jahson custom theme registered and active in WordPress](docs/media/01-theme-details.png)
+
+_Theme registration, project identity and the custom setup, typography and newsletter screens are available through WordPress Appearance._
+
 ## Editing without a page builder
 
-![Jahson registered as a custom theme in WordPress](docs/media/jahson-theme.webp)
+### Visual section controls
 
-_The custom theme inside WordPress. Page content, products, events and newsletter forms remain managed through their respective WordPress screens._
+![Jahson Designed Section in Gutenberg with labelled video-poster controls and a visual preview](docs/media/02-home-editor-desktop.png)
 
 The **Jahson Designed Section** block preserves the bespoke layout while providing visual previews, direct text editing and labelled media controls. Section images, backgrounds and video posters can be replaced through the Media Library without editing HTML. Existing blocks retain their identifiers and saved content format.
 
-A separate **Jahson Event List** block is server-rendered, so it displays current event records instead of saving dates into the page. Typography controls expose desktop, tablet and mobile text sizes. Newsletter placements render existing MC4WP forms and retain their connection and confirmation handling.
-
 [Gutenberg blocks →](blocks/) · [Section editor →](src/scripts/section-editor.js) · [Editing guide →](docs/newsletter-and-editing.md)
 
+### Responsive previews
+
+<img src="docs/media/03-responsive-preview.webp" alt="Narrow section preview showing the FEEL IT design and its Change background image control" width="560">
+
+_The narrow editor preview keeps the section's background-image control accessible while showing how its layout responds to a smaller viewport._
+
+Desktop, tablet and mobile preview widths let the editor inspect a section without changing its published layout.
+
+### Complete-page patterns
+
+![Jahson complete-page patterns available in the WordPress pattern library](docs/media/04-page-patterns.png)
+
+_Registered page patterns provide starting layouts for Home, Music, Science, Contact and the individual music pages. They appear in a dedicated Jahson category inside WordPress._
+
+Patterns reuse the same section blocks instead of introducing a separate page-builder data model.
+
+### Global typography controls
+
+![Jahson Typography settings with font-family choices and desktop, tablet and mobile size columns](docs/media/05-typography.webp)
+
+_Font families and text roles can be configured from one settings screen, with separate desktop, tablet and mobile values._
+
+These controls generate responsive CSS variables without rewriting page or product content. Display sizes can retain their original fluid sizing; defaults can be restored through the theme settings.
+
+[Typography implementation →](inc/typography.php)
+
+## Live event management
+
+![The Events Calendar event editor showing the selected performance date, times and timezone controls](docs/media/06-event-editor.png)
+
+_Performance dates, start and end times, timezone and listing options are managed through The Events Calendar's native event editor._
+
+A separate **Jahson Event List** block is server-rendered, so it displays current event records instead of saving dates into the page. The homepage, archive and individual event layouts share the same underlying records.
+
+[Event integration →](inc/events.php) · [Dynamic event block →](blocks/event-list/)
+
+## Existing newsletter connection
+
+![Jahson Newsletter settings for choosing existing MC4WP forms and the Contact Name merge tag](docs/media/07-newsletter-setup.png)
+
+_The theme selects the existing MC4WP form for general signup and Contact. The Contact variant can include an optional Name field using its configured merge tag._
+
+Newsletter placements render MC4WP's actual forms. The existing connection, audience, confirmation settings and submission handling stay with MC4WP and Mailchimp; the theme does not introduce another API-key store or subscriber database.
+
+[Newsletter adapter →](inc/newsletter.php)
+
 ## Migrating an existing website
+
+![Jahson Setup showing page assignments, optional imports and restore controls](docs/media/08-page-setup.webp)
+
+_The setup screen separates page assignment from content replacement and exposes restore controls for saved page backups._
 
 Theme activation does not import content. The setup screen assigns designs to WordPress pages, preserves page IDs and unrelated metadata, and makes replacement an explicit choice. Replacement saves a restorable backup; duplicate page assignments are rejected. Product examples are optional drafts and never include paid download files or payment credentials.
 
