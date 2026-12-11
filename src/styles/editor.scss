@@ -1,0 +1,23 @@
+.editor-styles-wrapper {
+	background: #f0f0f0;
+}
+.jts-editor-section {
+	border: 1px solid #ccc;
+	margin: 20px 0;
+	background: #101010;
+}
+.jts-editor-section-label {
+	font: 12px system-ui;
+	color: #111;
+	background: #e4ff5e;
+	padding: 10px 14px;
+}
+.jts-editor-section iframe {
+	display: block;
+}
+.jts-editor-section textarea {
+	font-family: monospace;
+}
+.editor-styles-wrapper .wp-block {
+	max-width: 1200px;
+}

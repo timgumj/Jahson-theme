@@ -1,0 +1,1480 @@
+[
+  {
+    "id": 3875,
+    "name": "Four Chamber Walls (unframed)",
+    "slug": "four-chamber-walls-unframed",
+    "parent": 0,
+    "type": "simple",
+    "variation": "",
+    "permalink": "https://jahsonthescientist.com/shop/four-chamber-walls-unframed/",
+    "sku": "",
+    "short_description": "<p>In collaboration with Eva Eichinger a 6 layer silk print, <strong>Four Chamber Walls</strong>. This limited edition of 36 prints are being sold as is or framed with<strong> non-reflective museum glass</strong>. Frame colours are available in white, black and dark brown</p>\n<div id=\"attachment_3872\" style=\"width: 287px\" class=\"wp-caption alignnone\"><img aria-describedby=\"caption-attachment-3872\" class=\"size-medium wp-image-3872\" src=\"https://jahsonthescientist.com/wp-content/uploads/2026/03/Silk-signing-277x300.jpeg\" alt=\"Signing Four Chamber Walls\" width=\"277\" height=\"300\" /><p id=\"caption-attachment-3872\" class=\"wp-caption-text\">Four Chamber Walls</p></div>",
+    "description": "<p>Proud to present<strong> Four Chamber Walls</strong>, a silk print collaboration with artist <a href=\"http://www.evaeichinger.com\"><strong>Eva Eichinger</strong></a> and<a href=\"http://www.kah-online.com\"> <strong>Kunst-Ab-Hinterhof</strong></a>. The process was highly organic and created with a kind of call and response between Eva and myself, where each element sparked a new idea of what the moment and the piece is calling for. The silk print was finalised with <strong>6 layers</strong>, all hand printed by KAH&#8217;s printerhof.</p>\n<p>We have created a<strong> limited edition</strong> of 36, the prints are being sold as is or framed with <strong>non-reflective museum glass</strong>. Frame colours are available in white, black and dark brown.</p>\n<p>Eva and I have started working together through a science and art collaboration, where we use the science in art in a workshop context, mainly <a href=\"http://www.cyanotoad.info\">Cyanotype</a> workshops.</p>",
+    "on_sale": false,
+    "prices": {
+      "price": "20000",
+      "regular_price": "20000",
+      "sale_price": "20000",
+      "price_range": null,
+      "currency_code": "EUR",
+      "currency_symbol": "€",
+      "currency_minor_unit": 2,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": "",
+      "currency_prefix": "€ ",
+      "currency_suffix": ""
+    },
+    "price_html": "<span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&euro;</span>&nbsp;200,00</span>",
+    "average_rating": "0",
+    "review_count": 0,
+    "images": [
+      {
+        "id": 3867,
+        "src": "https://jahsonthescientist.com/wp-content/uploads/2026/03/brown-frame.jpeg",
+        "thumbnail": "https://jahsonthescientist.com/wp-content/uploads/2026/03/brown-frame-300x300.jpeg",
+        "srcset": "https://jahsonthescientist.com/wp-content/uploads/2026/03/brown-frame.jpeg 1200w, https://jahsonthescientist.com/wp-content/uploads/2026/03/brown-frame-980x1060.jpeg 980w, https://jahsonthescientist.com/wp-content/uploads/2026/03/brown-frame-480x519.jpeg 480w",
+        "sizes": "(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1200px, 100vw",
+        "thumbnail_srcset": "",
+        "thumbnail_sizes": "",
+        "name": "Four Chambers Walls Brown Frame",
+        "alt": ""
+      }
+    ],
+    "categories": [],
+    "tags": [
+      {
+        "id": 87,
+        "name": "art",
+        "slug": "art",
+        "link": "https://jahsonthescientist.com/product-tag/art/"
+      },
+      {
+        "id": 90,
+        "name": "limited edition",
+        "slug": "limited-edition",
+        "link": "https://jahsonthescientist.com/product-tag/limited-edition/"
+      },
+      {
+        "id": 88,
+        "name": "merch",
+        "slug": "merch",
+        "link": "https://jahsonthescientist.com/product-tag/merch/"
+      },
+      {
+        "id": 89,
+        "name": "silk print",
+        "slug": "silk-print",
+        "link": "https://jahsonthescientist.com/product-tag/silk-print/"
+      }
+    ],
+    "brands": [],
+    "attributes": [],
+    "variations": [],
+    "grouped_products": [],
+    "has_options": false,
+    "is_purchasable": true,
+    "is_in_stock": true,
+    "is_on_backorder": false,
+    "low_stock_remaining": null,
+    "stock_availability": {
+      "text": "",
+      "class": "in-stock"
+    },
+    "sold_individually": false,
+    "weight": "",
+    "dimensions": {
+      "length": "",
+      "width": "",
+      "height": ""
+    },
+    "formatted_weight": "N/A",
+    "formatted_dimensions": "N/A",
+    "add_to_cart": {
+      "text": "Add to basket",
+      "description": "Add to basket: &ldquo;Four Chamber Walls (unframed)&rdquo;",
+      "url": "/wp-json/wc/store/v1/products?per_page=100&#038;add-to-cart=3875",
+      "single_text": "Add to basket",
+      "minimum": 1,
+      "maximum": 9999,
+      "multiple_of": 1
+    },
+    "is_password_protected": false,
+    "extensions": {},
+    "_links": {
+      "self": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products/3875",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products"
+        }
+      ],
+      "related": [
+        {
+          "embeddable": true,
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products?related=3875&per_page=10"
+        }
+      ]
+    },
+    "clean_description": "<p class=\"micro\">ABOUT THIS RELEASE / PRODUCT</p><p>Proud to present<strong> Four Chamber Walls</strong>, a silk print collaboration with artist <a href=\"http://www.evaeichinger.com\"><strong>Eva Eichinger</strong></a> and<a href=\"http://www.kah-online.com\"> <strong>Kunst-Ab-Hinterhof</strong></a>. The process was highly organic and created with a kind of call and response between Eva and myself, where each element sparked a new idea of what the moment and the piece is calling for. The silk print was finalised with <strong>6 layers</strong>, all hand printed by KAH’s printerhof.</p>\n<p>We have created a<strong> limited edition</strong> of 36, the prints are being sold as is or framed with <strong>non-reflective museum glass</strong>. Frame colours are available in white, black and dark brown.</p>\n<p>Eva and I have started working together through a science and art collaboration, where we use the science in art in a workshop context, mainly <a href=\"http://www.cyanotoad.info\">Cyanotype</a> workshops.</p>\n\t\t\t\t\n\t\t\t",
+    "clean_short": "<p>In collaboration with Eva Eichinger a 6 layer silk print, <strong>Four Chamber Walls</strong>. This limited edition of 36 prints are being sold as is or framed with<strong> non-reflective museum glass</strong>. Frame colours are available in white, black and dark brown</p>\n<img src=\"https://jahsonthescientist.com/wp-content/uploads/2026/03/Silk-signing-277x300.jpeg\" alt=\"Signing Four Chamber Walls\"><p>Four Chamber Walls</p>",
+    "local_image": "/assets/shop-product-1.jpg"
+  },
+  {
+    "id": 3865,
+    "name": "Four Chamber Walls Framed",
+    "slug": "four-chamber-walls-framed",
+    "parent": 0,
+    "type": "simple",
+    "variation": "",
+    "permalink": "https://jahsonthescientist.com/shop/four-chamber-walls-framed/",
+    "sku": "",
+    "short_description": "<p>In collaboration with Eva Eichinger a 6 layer silk print, <strong>Four Chamber Walls</strong>. This limited edition of 36 prints are being sold as is or framed with<strong> non-reflective museum glass</strong>. Frame colours are available in white, black and dark brown</p>\n<div id=\"attachment_3872-2\" style=\"width: 287px\" class=\"wp-caption alignnone\"><img aria-describedby=\"caption-attachment-3872-2\" class=\"size-medium wp-image-3872\" src=\"https://jahsonthescientist.com/wp-content/uploads/2026/03/Silk-signing-277x300.jpeg\" alt=\"Signing Four Chamber Walls\" width=\"277\" height=\"300\" /><p id=\"caption-attachment-3872-2\" class=\"wp-caption-text\">Four Chamber Walls</p></div>",
+    "description": "<p>Proud to present<strong> Four Chamber Walls</strong>, a silk print collaboration with artist <a href=\"http://www.evaeichinger.com\"><strong>Eva Eichinger</strong></a> and<a href=\"http://www.kah-online.com\"> <strong>Kunst-Ab-Hinterhof</strong></a>. The process was highly organic and created with a kind of call and response between Eva and myself, where each element sparked a new idea of what the moment and the piece is calling for. The silk print was finalised with <strong>6 layers</strong>, all hand printed by KAH&#8217;s printerhof.</p>\n<p>We have created a<strong> limited edition</strong> of 36, the prints are being sold as is or framed with <strong>non-reflective museum glass</strong>. Frame colours are available in white, black and dark brown.</p>\n<p>Eva and I have started working together through a science and art collaboration, where we use the science in art in a workshop context, mainly <a href=\"http://www.cyanotoad.info\">Cyanotype</a> workshops.</p>",
+    "on_sale": false,
+    "prices": {
+      "price": "29000",
+      "regular_price": "29000",
+      "sale_price": "29000",
+      "price_range": null,
+      "currency_code": "EUR",
+      "currency_symbol": "€",
+      "currency_minor_unit": 2,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": "",
+      "currency_prefix": "€ ",
+      "currency_suffix": ""
+    },
+    "price_html": "<span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&euro;</span>&nbsp;290,00</span>",
+    "average_rating": "0",
+    "review_count": 0,
+    "images": [
+      {
+        "id": 3867,
+        "src": "https://jahsonthescientist.com/wp-content/uploads/2026/03/brown-frame.jpeg",
+        "thumbnail": "https://jahsonthescientist.com/wp-content/uploads/2026/03/brown-frame-300x300.jpeg",
+        "srcset": "https://jahsonthescientist.com/wp-content/uploads/2026/03/brown-frame.jpeg 1200w, https://jahsonthescientist.com/wp-content/uploads/2026/03/brown-frame-980x1060.jpeg 980w, https://jahsonthescientist.com/wp-content/uploads/2026/03/brown-frame-480x519.jpeg 480w",
+        "sizes": "(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1200px, 100vw",
+        "thumbnail_srcset": "",
+        "thumbnail_sizes": "",
+        "name": "Four Chambers Walls Brown Frame",
+        "alt": ""
+      }
+    ],
+    "categories": [],
+    "tags": [
+      {
+        "id": 87,
+        "name": "art",
+        "slug": "art",
+        "link": "https://jahsonthescientist.com/product-tag/art/"
+      },
+      {
+        "id": 90,
+        "name": "limited edition",
+        "slug": "limited-edition",
+        "link": "https://jahsonthescientist.com/product-tag/limited-edition/"
+      },
+      {
+        "id": 88,
+        "name": "merch",
+        "slug": "merch",
+        "link": "https://jahsonthescientist.com/product-tag/merch/"
+      },
+      {
+        "id": 89,
+        "name": "silk print",
+        "slug": "silk-print",
+        "link": "https://jahsonthescientist.com/product-tag/silk-print/"
+      }
+    ],
+    "brands": [],
+    "attributes": [],
+    "variations": [],
+    "grouped_products": [],
+    "has_options": false,
+    "is_purchasable": true,
+    "is_in_stock": true,
+    "is_on_backorder": false,
+    "low_stock_remaining": null,
+    "stock_availability": {
+      "text": "",
+      "class": "in-stock"
+    },
+    "sold_individually": false,
+    "weight": "",
+    "dimensions": {
+      "length": "",
+      "width": "",
+      "height": ""
+    },
+    "formatted_weight": "N/A",
+    "formatted_dimensions": "N/A",
+    "add_to_cart": {
+      "text": "Add to basket",
+      "description": "Add to basket: &ldquo;Four Chamber Walls Framed&rdquo;",
+      "url": "/wp-json/wc/store/v1/products?per_page=100&#038;add-to-cart=3865",
+      "single_text": "Add to basket",
+      "minimum": 1,
+      "maximum": 9999,
+      "multiple_of": 1
+    },
+    "is_password_protected": false,
+    "extensions": {},
+    "_links": {
+      "self": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products/3865",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products"
+        }
+      ],
+      "related": [
+        {
+          "embeddable": true,
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products?related=3865&per_page=10"
+        }
+      ]
+    },
+    "clean_description": "<p class=\"micro\">ABOUT THIS RELEASE / PRODUCT</p><p>Proud to present<strong> Four Chamber Walls</strong>, a silk print collaboration with artist <a href=\"http://www.evaeichinger.com\"><strong>Eva Eichinger</strong></a> and<a href=\"http://www.kah-online.com\"> <strong>Kunst-Ab-Hinterhof</strong></a>. The process was highly organic and created with a kind of call and response between Eva and myself, where each element sparked a new idea of what the moment and the piece is calling for. The silk print was finalised with <strong>6 layers</strong>, all hand printed by KAH’s printerhof.</p>\n<p>We have created a<strong> limited edition</strong> of 36, the prints are being sold as is or framed with <strong>non-reflective museum glass</strong>. Frame colours are available in white, black and dark brown.</p>\n<p>Eva and I have started working together through a science and art collaboration, where we use the science in art in a workshop context, mainly <a href=\"http://www.cyanotoad.info\">Cyanotype</a> workshops.</p>\n\n",
+    "clean_short": "<p>In collaboration with Eva Eichinger a 6 layer silk print, <strong>Four Chamber Walls</strong>. This limited edition of 36 prints are being sold as is or framed with<strong> non-reflective museum glass</strong>. Frame colours are available in white, black and dark brown</p>\n<img src=\"https://jahsonthescientist.com/wp-content/uploads/2026/03/Silk-signing-277x300.jpeg\" alt=\"Signing Four Chamber Walls\"><p>Four Chamber Walls</p>",
+    "local_image": "/assets/shop-product-2.jpg"
+  },
+  {
+    "id": 3700,
+    "name": "No Doubt EP (CD)",
+    "slug": "no-doubt-ep-cd",
+    "parent": 0,
+    "type": "simple",
+    "variation": "",
+    "permalink": "https://jahsonthescientist.com/shop/no-doubt-ep-cd/",
+    "sku": "",
+    "short_description": "<p>No Doubt EP</p>\n<p>CD with inlay which includes cover art graphics, lyrics, credits and No Doubt quote &#8220;Doubt is the killer of man&#8221; by Nigel Roberts, Jahson&#8217;s uncle, mentor and ancestor.</p>\n<p>&nbsp;</p>",
+    "description": "<p>[et_pb_section fb_built=&#8221;1&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;0px||||false|false&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_row _builder_version=&#8221;4.16&#8243; background_size=&#8221;initial&#8221; background_position=&#8221;top_left&#8221; background_repeat=&#8221;repeat&#8221; width=&#8221;100%&#8221; custom_padding=&#8221;0px||0px||false|false&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_column type=&#8221;4_4&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_breadcrumb _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_breadcrumb][et_pb_wc_cart_notice _builder_version=&#8221;4.19.2&#8243; background_color=&#8221;#000000&#8243; custom_button=&#8221;on&#8221; button_text_color=&#8221;#000000&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_cart_notice][/et_pb_column][/et_pb_row][et_pb_row column_structure=&#8221;1_2,1_2&#8243; _builder_version=&#8221;4.16&#8243; background_size=&#8221;initial&#8221; background_position=&#8221;top_left&#8221; background_repeat=&#8221;repeat&#8221; width=&#8221;100%&#8221; custom_padding=&#8221;0px||||false|false&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_column type=&#8221;1_2&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_images _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_images][/et_pb_column][et_pb_column type=&#8221;1_2&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_title _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_title][et_pb_wc_rating _builder_version=&#8221;4.19.2&#8243; rating_text_color=&#8221;#000000&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_rating][et_pb_wc_price _builder_version=&#8221;4.19.2&#8243; body_text_color=&#8221;#000000&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_price][et_pb_wc_description _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_description][et_pb_wc_add_to_cart _builder_version=&#8221;4.19.2&#8243; custom_button=&#8221;on&#8221; button_text_color=&#8221;#000000&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_add_to_cart][et_pb_wc_meta _builder_version=&#8221;4.19.2&#8243; body_text_color=&#8221;#000000&#8243; body_font_size=&#8221;17px&#8221; link_font=&#8221;||||on||||&#8221; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_meta][/et_pb_column][/et_pb_row][et_pb_row _builder_version=&#8221;4.16&#8243; background_size=&#8221;initial&#8221; background_position=&#8221;top_left&#8221; background_repeat=&#8221;repeat&#8221; width=&#8221;100%&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_column type=&#8221;4_4&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_tabs _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;]\t\t\t\t\t[/et_pb_wc_tabs][et_pb_wc_upsells _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_upsells][et_pb_wc_related_products _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_related_products][/et_pb_column][/et_pb_row][/et_pb_section]</p>",
+    "on_sale": false,
+    "prices": {
+      "price": "1200",
+      "regular_price": "1200",
+      "sale_price": "1200",
+      "price_range": null,
+      "currency_code": "EUR",
+      "currency_symbol": "€",
+      "currency_minor_unit": 2,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": "",
+      "currency_prefix": "€ ",
+      "currency_suffix": ""
+    },
+    "price_html": "<span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&euro;</span>&nbsp;12,00</span>",
+    "average_rating": "0",
+    "review_count": 0,
+    "images": [
+      {
+        "id": 2523,
+        "src": "https://jahsonthescientist.com/wp-content/uploads/2022/12/01-Season-flip-remix-mp3-mp3-image.png",
+        "thumbnail": "https://jahsonthescientist.com/wp-content/uploads/2022/12/01-Season-flip-remix-mp3-mp3-image-300x300.png",
+        "srcset": "https://jahsonthescientist.com/wp-content/uploads/2022/12/01-Season-flip-remix-mp3-mp3-image.png 1969w, https://jahsonthescientist.com/wp-content/uploads/2022/12/01-Season-flip-remix-mp3-mp3-image-1280x1280.png 1280w, https://jahsonthescientist.com/wp-content/uploads/2022/12/01-Season-flip-remix-mp3-mp3-image-980x980.png 980w, https://jahsonthescientist.com/wp-content/uploads/2022/12/01-Season-flip-remix-mp3-mp3-image-480x480.png 480w",
+        "sizes": "(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1969px, 100vw",
+        "thumbnail_srcset": "",
+        "thumbnail_sizes": "",
+        "name": "",
+        "alt": ""
+      }
+    ],
+    "categories": [
+      {
+        "id": 70,
+        "name": "EPs/Albums",
+        "slug": "music-eps-albums",
+        "link": "https://jahsonthescientist.com/product-category/music-eps-albums/"
+      },
+      {
+        "id": 86,
+        "name": "Music",
+        "slug": "musics",
+        "link": "https://jahsonthescientist.com/product-category/musics/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 72,
+        "name": "EP",
+        "slug": "ep",
+        "link": "https://jahsonthescientist.com/product-tag/ep/"
+      },
+      {
+        "id": 71,
+        "name": "No Doubt",
+        "slug": "no-doubt",
+        "link": "https://jahsonthescientist.com/product-tag/no-doubt/"
+      }
+    ],
+    "brands": [],
+    "attributes": [
+      {
+        "id": 2,
+        "name": "Music",
+        "taxonomy": "pa_music",
+        "has_variations": false,
+        "terms": [
+          {
+            "id": 84,
+            "name": "Music",
+            "slug": "music"
+          }
+        ]
+      }
+    ],
+    "variations": [],
+    "grouped_products": [],
+    "has_options": false,
+    "is_purchasable": true,
+    "is_in_stock": true,
+    "is_on_backorder": false,
+    "low_stock_remaining": null,
+    "stock_availability": {
+      "text": "",
+      "class": "in-stock"
+    },
+    "sold_individually": true,
+    "weight": "",
+    "dimensions": {
+      "length": "",
+      "width": "",
+      "height": ""
+    },
+    "formatted_weight": "N/A",
+    "formatted_dimensions": "N/A",
+    "add_to_cart": {
+      "text": "Add to basket",
+      "description": "Add to basket: &ldquo;No Doubt EP (CD)&rdquo;",
+      "url": "/wp-json/wc/store/v1/products?per_page=100&#038;add-to-cart=3700",
+      "single_text": "Add to basket",
+      "minimum": 1,
+      "maximum": 1,
+      "multiple_of": 1
+    },
+    "is_password_protected": false,
+    "extensions": {},
+    "_links": {
+      "self": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products/3700",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products"
+        }
+      ],
+      "related": [
+        {
+          "embeddable": true,
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products?related=3700&per_page=10"
+        }
+      ]
+    },
+    "clean_description": "<p class=\"micro\">ABOUT THIS RELEASE / PRODUCT</p><p>No Doubt EP (Ep, Booklet with lyrics, Cover Art)</p>\n<p>Lyrics written and performed by Jahson The Scientist<br>\nProduced by Flip(Texta) / Track 1<br>\nProduced by Mez / Track 2,4<br>\nProduced by Drew Track 5<br>\nCuts by Dj Kapazunda / Track 1,5<br>\nMastered by Cohen Yusha<br>\nArt by Aindebo<br>\nGraphics by Design on Dimand</p>\n\n",
+    "clean_short": "<p>No Doubt EP</p>\n<p>CD with inlay which includes cover art graphics, lyrics, credits and No Doubt quote “Doubt is the killer of man” by Nigel Roberts, Jahson’s uncle, mentor and ancestor.</p>\n<p> </p>",
+    "local_image": "/assets/shop-product-3.jpg"
+  },
+  {
+    "id": 3540,
+    "name": "Inner Heights (digital album)",
+    "slug": "inner-heights-digital-album",
+    "parent": 0,
+    "type": "simple",
+    "variation": "",
+    "permalink": "https://jahsonthescientist.com/shop/inner-heights-digital-album/",
+    "sku": "",
+    "short_description": "<p>Inner Heights (digital album), high quality (wav) files, album front cover art, front and back vinyl cover with credits</p>",
+    "description": "<p>[et_pb_section fb_built=&#8221;1&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;0px||||false|false&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_row _builder_version=&#8221;4.16&#8243; background_size=&#8221;initial&#8221; background_position=&#8221;top_left&#8221; background_repeat=&#8221;repeat&#8221; width=&#8221;100%&#8221; custom_padding=&#8221;0px||0px||false|false&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_column type=&#8221;4_4&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_breadcrumb _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_breadcrumb][et_pb_wc_cart_notice _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_cart_notice][/et_pb_column][/et_pb_row][et_pb_row column_structure=&#8221;1_2,1_2&#8243; _builder_version=&#8221;4.16&#8243; background_size=&#8221;initial&#8221; background_position=&#8221;top_left&#8221; background_repeat=&#8221;repeat&#8221; width=&#8221;100%&#8221; custom_padding=&#8221;0px||||false|false&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_column type=&#8221;1_2&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_images _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_images][/et_pb_column][et_pb_column type=&#8221;1_2&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_title _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_title][et_pb_wc_rating _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_rating][et_pb_wc_price _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_price][et_pb_wc_description _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_description][et_pb_wc_add_to_cart _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_add_to_cart][et_pb_wc_meta _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_meta][/et_pb_column][/et_pb_row][et_pb_row _builder_version=&#8221;4.16&#8243; background_size=&#8221;initial&#8221; background_position=&#8221;top_left&#8221; background_repeat=&#8221;repeat&#8221; width=&#8221;100%&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_column type=&#8221;4_4&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_tabs _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;] [/et_pb_wc_tabs][et_pb_wc_upsells _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_upsells][et_pb_wc_related_products _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_related_products][/et_pb_column][/et_pb_row][/et_pb_section]</p>",
+    "on_sale": false,
+    "prices": {
+      "price": "1000",
+      "regular_price": "1000",
+      "sale_price": "1000",
+      "price_range": null,
+      "currency_code": "EUR",
+      "currency_symbol": "€",
+      "currency_minor_unit": 2,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": "",
+      "currency_prefix": "€ ",
+      "currency_suffix": ""
+    },
+    "price_html": "<span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&euro;</span>&nbsp;10,00</span>",
+    "average_rating": "0",
+    "review_count": 0,
+    "images": [
+      {
+        "id": 3536,
+        "src": "https://jahsonthescientist.com/wp-content/uploads/2025/04/Inner-Heights-album-frontcover3000-scaled.jpg",
+        "thumbnail": "https://jahsonthescientist.com/wp-content/uploads/2025/04/Inner-Heights-album-frontcover3000-300x300.jpg",
+        "srcset": "https://jahsonthescientist.com/wp-content/uploads/2025/04/Inner-Heights-album-frontcover3000-scaled.jpg 2560w, https://jahsonthescientist.com/wp-content/uploads/2025/04/Inner-Heights-album-frontcover3000-1280x1280.jpg 1280w, https://jahsonthescientist.com/wp-content/uploads/2025/04/Inner-Heights-album-frontcover3000-980x980.jpg 980w, https://jahsonthescientist.com/wp-content/uploads/2025/04/Inner-Heights-album-frontcover3000-480x480.jpg 480w",
+        "sizes": "(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw",
+        "thumbnail_srcset": "",
+        "thumbnail_sizes": "",
+        "name": "Inner Heights album frontcover3000",
+        "alt": "pre-release listening"
+      }
+    ],
+    "categories": [
+      {
+        "id": 70,
+        "name": "EPs/Albums",
+        "slug": "music-eps-albums",
+        "link": "https://jahsonthescientist.com/product-category/music-eps-albums/"
+      },
+      {
+        "id": 86,
+        "name": "Music",
+        "slug": "musics",
+        "link": "https://jahsonthescientist.com/product-category/musics/"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [
+      {
+        "id": 2,
+        "name": "Music",
+        "taxonomy": "pa_music",
+        "has_variations": false,
+        "terms": [
+          {
+            "id": 84,
+            "name": "Music",
+            "slug": "music"
+          }
+        ]
+      }
+    ],
+    "variations": [],
+    "grouped_products": [],
+    "has_options": false,
+    "is_purchasable": true,
+    "is_in_stock": true,
+    "is_on_backorder": false,
+    "low_stock_remaining": null,
+    "stock_availability": {
+      "text": "",
+      "class": "in-stock"
+    },
+    "sold_individually": false,
+    "weight": "",
+    "dimensions": {
+      "length": "",
+      "width": "",
+      "height": ""
+    },
+    "formatted_weight": "N/A",
+    "formatted_dimensions": "N/A",
+    "add_to_cart": {
+      "text": "Add to basket",
+      "description": "Add to basket: &ldquo;Inner Heights (digital album)&rdquo;",
+      "url": "/wp-json/wc/store/v1/products?per_page=100&#038;add-to-cart=3540",
+      "single_text": "Add to basket",
+      "minimum": 1,
+      "maximum": 9999,
+      "multiple_of": 1
+    },
+    "is_password_protected": false,
+    "extensions": {},
+    "_links": {
+      "self": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products/3540",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products"
+        }
+      ],
+      "related": [
+        {
+          "embeddable": true,
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products?related=3540&per_page=10"
+        }
+      ]
+    },
+    "clean_description": "<p class=\"micro\">ABOUT THIS RELEASE / PRODUCT</p><p>‘Inner Heights’ is the first solo album of Jahson The Scientist and as the title suggests is about tapping into our inner realities that exist beyond what we see. Inspired by the quantum world, David Bohm’s “implicate order” and an understanding that intangible things affect physical reality. These concepts are woven in the wordplay and lyrics of this hip hop album with UK influences and afro-rhythms. “Inner Heights” is a reflection of a journey of an Afro-Caribbean Londoner living in Austria.</p>\n<p>Science and technology has allowed us to access more information in the palm of our hand than a<br>\nlibrary can be filled with books. However, we are becoming so externally focused and are losing<br>\nour own internal sat-nav and AI friendship has turned up as a solution to our decreasing social<br>\ninteraction. “Inner Heights” is an empowering rebellion to this, it embraces the chaos of life and<br>\nurges us to claim our sovereignty by embracing our individual worlds, our differences and<br>\ncelebrating that when we interact to form society.<br>\nThe album brings a spotlight on themes like boundary setting on “Dutty Water, Plush Vessel”,<br>\nforgiveness on “4-Giving” and self worth “Hybreed”, featuring vocals from Paulo Luemba and<br>\nproduction from Simon Öggl, Silly Crystal, Harry Dean Lewis, Slugggz and Mez. On the chorus of<br>\n“Inner Heights” Paulo Luemba calls us to to embrace our centre and Jahson asks us to trust our path<br>\nand timing “in the right time, with no force, it happens”. “Lean on you” is asking us to trust the<br>\nunseen source of life “Who’s bigger than “Jah”.</p>\n\n\t\t\t\t\n\t\t\t",
+    "clean_short": "<p>Inner Heights (digital album), high quality (wav) files, album front cover art, front and back vinyl cover with credits</p>",
+    "local_image": "/assets/shop-product-0.jpg"
+  },
+  {
+    "id": 3603,
+    "name": "Inner Heights (album vinyl) Free digital download included.",
+    "slug": "inner-heights-album-vinyl",
+    "parent": 0,
+    "type": "simple",
+    "variation": "",
+    "permalink": "https://jahsonthescientist.com/shop/inner-heights-album-vinyl/",
+    "sku": "",
+    "short_description": "<p>Inner Heights (physical album, vinyl), high fidelity cut, album front cover art, front and back vinyl cover with credits</p>",
+    "description": "<p>‘Inner Heights’ is the first solo album of Jahson The Scientist and as the title suggests is about tapping into our inner realities that exist beyond what we see. Inspired by the quantum world, David Bohm’s “implicate order” and an understanding that intangible things affect physical reality. These concepts are woven in the wordplay and lyrics of this hip hop album with UK influences and afro-rhythms. “Inner Heights” is a reflection of a journey of an Afro-Caribbean Londoner living in Austria.</p>\n<p>This order is a vinyl album order</p>\n<p>Science and technology has allowed us to access more information in the palm of our hand than a library can be filled with books. However, we are becoming so externally focused and are losing our own internal sat-nav and AI friendship has turned up as a solution to our decreasing social interaction. “Inner Heights” is an empowering rebellion to this, it embraces the chaos of life and urges us to claim our sovereignty by embracing our individual worlds, our differences and celebrating that when we interact to form society.</p>\n<p>The album brings a spotlight on themes like boundary setting on “Dutty Water, Plush Vessel”, forgiveness on “4-Giving” and self worth “Hybreed”, featuring vocals from Paulo Luemba and production from Simon Öggl, Silly Crystal, Harry Dean Lewis, Slugggz and Mez. On the chorus of “Inner Heights” Paulo Luemba calls us to to embrace our centre and Jahson asks us to trust our path and timing “in the right time, with no force, it happens”. “Lean on you” is asking us to trust the<br />\nunseen source of life “Who’s bigger than “Jah”.</p>",
+    "on_sale": false,
+    "prices": {
+      "price": "2500",
+      "regular_price": "2500",
+      "sale_price": "2500",
+      "price_range": null,
+      "currency_code": "EUR",
+      "currency_symbol": "€",
+      "currency_minor_unit": 2,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": "",
+      "currency_prefix": "€ ",
+      "currency_suffix": ""
+    },
+    "price_html": "<span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&euro;</span>&nbsp;25,00</span>",
+    "average_rating": "0",
+    "review_count": 0,
+    "images": [
+      {
+        "id": 3604,
+        "src": "https://jahsonthescientist.com/wp-content/uploads/2025/05/Untitled-design.jpg",
+        "thumbnail": "https://jahsonthescientist.com/wp-content/uploads/2025/05/Untitled-design-300x300.jpg",
+        "srcset": "https://jahsonthescientist.com/wp-content/uploads/2025/05/Untitled-design.jpg 2048w, https://jahsonthescientist.com/wp-content/uploads/2025/05/Untitled-design-1280x821.jpg 1280w, https://jahsonthescientist.com/wp-content/uploads/2025/05/Untitled-design-980x628.jpg 980w, https://jahsonthescientist.com/wp-content/uploads/2025/05/Untitled-design-480x308.jpg 480w",
+        "sizes": "(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2048px, 100vw",
+        "thumbnail_srcset": "",
+        "thumbnail_sizes": "",
+        "name": "Inner Heights vinyl",
+        "alt": "Inner Heights album, vinyl"
+      }
+    ],
+    "categories": [
+      {
+        "id": 70,
+        "name": "EPs/Albums",
+        "slug": "music-eps-albums",
+        "link": "https://jahsonthescientist.com/product-category/music-eps-albums/"
+      },
+      {
+        "id": 86,
+        "name": "Music",
+        "slug": "musics",
+        "link": "https://jahsonthescientist.com/product-category/musics/"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [
+      {
+        "id": 2,
+        "name": "Music",
+        "taxonomy": "pa_music",
+        "has_variations": false,
+        "terms": [
+          {
+            "id": 84,
+            "name": "Music",
+            "slug": "music"
+          }
+        ]
+      }
+    ],
+    "variations": [],
+    "grouped_products": [],
+    "has_options": false,
+    "is_purchasable": true,
+    "is_in_stock": true,
+    "is_on_backorder": false,
+    "low_stock_remaining": null,
+    "stock_availability": {
+      "text": "",
+      "class": "in-stock"
+    },
+    "sold_individually": false,
+    "weight": "",
+    "dimensions": {
+      "length": "",
+      "width": "",
+      "height": ""
+    },
+    "formatted_weight": "N/A",
+    "formatted_dimensions": "N/A",
+    "add_to_cart": {
+      "text": "Add to basket",
+      "description": "Add to basket: &ldquo;Inner Heights (album vinyl) Free digital download included.&rdquo;",
+      "url": "/wp-json/wc/store/v1/products?per_page=100&#038;add-to-cart=3603",
+      "single_text": "Add to basket",
+      "minimum": 1,
+      "maximum": 9999,
+      "multiple_of": 1
+    },
+    "is_password_protected": false,
+    "extensions": {},
+    "_links": {
+      "self": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products/3603",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products"
+        }
+      ],
+      "related": [
+        {
+          "embeddable": true,
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products?related=3603&per_page=10"
+        }
+      ]
+    },
+    "clean_description": "<p class=\"micro\">ABOUT THIS RELEASE / PRODUCT</p><p>‘Inner Heights’ is the first solo album of Jahson The Scientist and as the title suggests is about tapping into our inner realities that exist beyond what we see. Inspired by the quantum world, David Bohm’s “implicate order” and an understanding that intangible things affect physical reality. These concepts are woven in the wordplay and lyrics of this hip hop album with UK influences and afro-rhythms. “Inner Heights” is a reflection of a journey of an Afro-Caribbean Londoner living in Austria.</p>\n<p>This order is a vinyl album order</p>\n<p>Science and technology has allowed us to access more information in the palm of our hand than a library can be filled with books. However, we are becoming so externally focused and are losing our own internal sat-nav and AI friendship has turned up as a solution to our decreasing social interaction. “Inner Heights” is an empowering rebellion to this, it embraces the chaos of life and urges us to claim our sovereignty by embracing our individual worlds, our differences and celebrating that when we interact to form society.</p>\n<p>The album brings a spotlight on themes like boundary setting on “Dutty Water, Plush Vessel”, forgiveness on “4-Giving” and self worth “Hybreed”, featuring vocals from Paulo Luemba and production from Simon Öggl, Silly Crystal, Harry Dean Lewis, Slugggz and Mez. On the chorus of “Inner Heights” Paulo Luemba calls us to to embrace our centre and Jahson asks us to trust our path and timing “in the right time, with no force, it happens”. “Lean on you” is asking us to trust the<br>\nunseen source of life “Who’s bigger than “Jah”.</p>\n\t\t\t\t\n\t\t\t",
+    "clean_short": "<p>Inner Heights (physical album, vinyl), high fidelity cut, album front cover art, front and back vinyl cover with credits</p>",
+    "local_image": "/assets/shop-product-4.jpg"
+  },
+  {
+    "id": 3602,
+    "name": "Inner Heights (T-Shirt)",
+    "slug": "inner-heights-t-shirt",
+    "parent": 0,
+    "type": "simple",
+    "variation": "",
+    "permalink": "https://jahsonthescientist.com/shop/inner-heights-t-shirt/",
+    "sku": "",
+    "short_description": "<p>This order: T-shirt black (yellow wording), plane back</p>\n<p>Sizes: M, L, XL</p>",
+    "description": "<p>‘Inner Heights’ is the first solo album of Jahson The Scientist and as the title suggests is about tapping into our inner realities that exist beyond what we see.</p>\n<p>This order: T-shirt black (yellow wording), plane back</p>\n<p>Sizes: M, L, XL</p>\n<p>&nbsp;</p>",
+    "on_sale": false,
+    "prices": {
+      "price": "2500",
+      "regular_price": "2500",
+      "sale_price": "2500",
+      "price_range": null,
+      "currency_code": "EUR",
+      "currency_symbol": "€",
+      "currency_minor_unit": 2,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": "",
+      "currency_prefix": "€ ",
+      "currency_suffix": ""
+    },
+    "price_html": "<span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&euro;</span>&nbsp;25,00</span>",
+    "average_rating": "0",
+    "review_count": 0,
+    "images": [
+      {
+        "id": 3642,
+        "src": "https://jahsonthescientist.com/wp-content/uploads/2025/05/Inner-Heights-T-shirt-Black.jpg",
+        "thumbnail": "https://jahsonthescientist.com/wp-content/uploads/2025/05/Inner-Heights-T-shirt-Black-300x300.jpg",
+        "srcset": "https://jahsonthescientist.com/wp-content/uploads/2025/05/Inner-Heights-T-shirt-Black.jpg 1079w, https://jahsonthescientist.com/wp-content/uploads/2025/05/Inner-Heights-T-shirt-Black-980x1247.jpg 980w, https://jahsonthescientist.com/wp-content/uploads/2025/05/Inner-Heights-T-shirt-Black-480x611.jpg 480w",
+        "sizes": "(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1079px, 100vw",
+        "thumbnail_srcset": "",
+        "thumbnail_sizes": "",
+        "name": "Inner Heights T-shirt Black",
+        "alt": "Front left breast logo"
+      }
+    ],
+    "categories": [
+      {
+        "id": 85,
+        "name": "Merch",
+        "slug": "merchs",
+        "link": "https://jahsonthescientist.com/product-category/merchs/"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "Merch",
+        "taxonomy": "pa_merch",
+        "has_variations": false,
+        "terms": [
+          {
+            "id": 83,
+            "name": "Merch",
+            "slug": "merch"
+          }
+        ]
+      }
+    ],
+    "variations": [],
+    "grouped_products": [],
+    "has_options": false,
+    "is_purchasable": true,
+    "is_in_stock": true,
+    "is_on_backorder": false,
+    "low_stock_remaining": null,
+    "stock_availability": {
+      "text": "",
+      "class": "in-stock"
+    },
+    "sold_individually": false,
+    "weight": "",
+    "dimensions": {
+      "length": "",
+      "width": "",
+      "height": ""
+    },
+    "formatted_weight": "N/A",
+    "formatted_dimensions": "N/A",
+    "add_to_cart": {
+      "text": "Add to basket",
+      "description": "Add to basket: &ldquo;Inner Heights (T-Shirt)&rdquo;",
+      "url": "/wp-json/wc/store/v1/products?per_page=100&#038;add-to-cart=3602",
+      "single_text": "Add to basket",
+      "minimum": 1,
+      "maximum": 9999,
+      "multiple_of": 1
+    },
+    "is_password_protected": false,
+    "extensions": {},
+    "_links": {
+      "self": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products/3602",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products"
+        }
+      ],
+      "related": [
+        {
+          "embeddable": true,
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products?related=3602&per_page=10"
+        }
+      ]
+    },
+    "clean_description": "<p class=\"micro\">ABOUT THIS RELEASE / PRODUCT</p><p>‘Inner Heights’ is the first solo album of Jahson The Scientist and as the title suggests is about tapping into our inner realities that exist beyond what we see.</p>\n<p>This order: T-shirt black (yellow wording), plane back</p>\n<p>Sizes: M, L, XL</p>\n<p> </p>\n\n",
+    "clean_short": "<p>This order: T-shirt black (yellow wording), plane back</p>\n<p>Sizes: M, L, XL</p>",
+    "local_image": "/assets/shop-product-5.jpg"
+  },
+  {
+    "id": 2983,
+    "name": "Diamonds in My Backyard &#8211; Single",
+    "slug": "diamonds-in-my-backward-single",
+    "parent": 0,
+    "type": "simple",
+    "variation": "",
+    "permalink": "https://jahsonthescientist.com/shop/diamonds-in-my-backward-single/",
+    "sku": "",
+    "short_description": "",
+    "description": "<p>[et_pb_section fb_built=&#8221;1&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;0px||||false|false&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_row _builder_version=&#8221;4.16&#8243; background_size=&#8221;initial&#8221; background_position=&#8221;top_left&#8221; background_repeat=&#8221;repeat&#8221; width=&#8221;100%&#8221; custom_padding=&#8221;0px||0px||false|false&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_column type=&#8221;4_4&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_breadcrumb _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_breadcrumb][et_pb_wc_cart_notice _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_cart_notice][/et_pb_column][/et_pb_row][et_pb_row _builder_version=&#8221;4.16&#8243; background_size=&#8221;initial&#8221; background_position=&#8221;top_left&#8221; background_repeat=&#8221;repeat&#8221; width=&#8221;100%&#8221; custom_padding=&#8221;0px||||false|false&#8221; global_colors_info=&#8221;{}&#8221; column_structure=&#8221;1_2,1_2&#8243;][et_pb_column type=&#8221;1_2&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_images _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_images][/et_pb_column][et_pb_column type=&#8221;1_2&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_title _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_title][et_pb_wc_rating _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_rating][et_pb_wc_price _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_price][et_pb_wc_description _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_description][et_pb_wc_add_to_cart _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_add_to_cart][et_pb_wc_meta _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_meta][/et_pb_column][/et_pb_row][et_pb_row _builder_version=&#8221;4.16&#8243; background_size=&#8221;initial&#8221; background_position=&#8221;top_left&#8221; background_repeat=&#8221;repeat&#8221; width=&#8221;100%&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_column type=&#8221;4_4&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_tabs _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;]\t\t\t\t\t[/et_pb_wc_tabs][et_pb_wc_upsells _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_upsells][et_pb_wc_related_products _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_related_products][/et_pb_column][/et_pb_row][/et_pb_section]</p>",
+    "on_sale": false,
+    "prices": {
+      "price": "200",
+      "regular_price": "200",
+      "sale_price": "200",
+      "price_range": null,
+      "currency_code": "EUR",
+      "currency_symbol": "€",
+      "currency_minor_unit": 2,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": "",
+      "currency_prefix": "€ ",
+      "currency_suffix": ""
+    },
+    "price_html": "<span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&euro;</span>&nbsp;2,00</span>",
+    "average_rating": "0",
+    "review_count": 0,
+    "images": [
+      {
+        "id": 2984,
+        "src": "https://jahsonthescientist.com/wp-content/uploads/2024/02/JAH_COVER_ART_DIAMONDS_IN_MY_BACKYARD.jpg",
+        "thumbnail": "https://jahsonthescientist.com/wp-content/uploads/2024/02/JAH_COVER_ART_DIAMONDS_IN_MY_BACKYARD-300x300.jpg",
+        "srcset": "https://jahsonthescientist.com/wp-content/uploads/2024/02/JAH_COVER_ART_DIAMONDS_IN_MY_BACKYARD.jpg 1500w, https://jahsonthescientist.com/wp-content/uploads/2024/02/JAH_COVER_ART_DIAMONDS_IN_MY_BACKYARD-1280x1280.jpg 1280w, https://jahsonthescientist.com/wp-content/uploads/2024/02/JAH_COVER_ART_DIAMONDS_IN_MY_BACKYARD-980x980.jpg 980w, https://jahsonthescientist.com/wp-content/uploads/2024/02/JAH_COVER_ART_DIAMONDS_IN_MY_BACKYARD-480x480.jpg 480w",
+        "sizes": "(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1500px, 100vw",
+        "thumbnail_srcset": "",
+        "thumbnail_sizes": "",
+        "name": "JAH_COVER_ART_DIAMONDS_IN_MY_BACKYARD",
+        "alt": ""
+      }
+    ],
+    "categories": [
+      {
+        "id": 86,
+        "name": "Music",
+        "slug": "musics",
+        "link": "https://jahsonthescientist.com/product-category/musics/"
+      },
+      {
+        "id": 69,
+        "name": "Singles",
+        "slug": "music-singles",
+        "link": "https://jahsonthescientist.com/product-category/music-singles/"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [
+      {
+        "id": 2,
+        "name": "Music",
+        "taxonomy": "pa_music",
+        "has_variations": false,
+        "terms": [
+          {
+            "id": 84,
+            "name": "Music",
+            "slug": "music"
+          }
+        ]
+      }
+    ],
+    "variations": [],
+    "grouped_products": [],
+    "has_options": false,
+    "is_purchasable": true,
+    "is_in_stock": true,
+    "is_on_backorder": false,
+    "low_stock_remaining": null,
+    "stock_availability": {
+      "text": "",
+      "class": "in-stock"
+    },
+    "sold_individually": false,
+    "weight": "",
+    "dimensions": {
+      "length": "",
+      "width": "",
+      "height": ""
+    },
+    "formatted_weight": "N/A",
+    "formatted_dimensions": "N/A",
+    "add_to_cart": {
+      "text": "Add to basket",
+      "description": "Add to basket: &ldquo;Diamonds in My Backyard &#8211; Single&rdquo;",
+      "url": "/wp-json/wc/store/v1/products?per_page=100&#038;add-to-cart=2983",
+      "single_text": "Add to basket",
+      "minimum": 1,
+      "maximum": 9999,
+      "multiple_of": 1
+    },
+    "is_password_protected": false,
+    "extensions": {},
+    "_links": {
+      "self": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products/2983",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products"
+        }
+      ],
+      "related": [
+        {
+          "embeddable": true,
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products?related=2983&per_page=10"
+        }
+      ]
+    },
+    "clean_description": "<p class=\"micro\">ABOUT THIS RELEASE / PRODUCT</p><br>\nLyrics written and performed by Jahson The Scientist<br>\nProduced by Simon Öggl<br>\nCO-production Mez, Jahson The Scientist<br>\nCover art/ Graphics by KMDC2Picture by Ina Aydogan<br>\n9 Star Records\n\n\t\t\t\t\n\t\t\t",
+    "clean_short": "<p></p>",
+    "local_image": "/assets/shop-product-6.jpg"
+  },
+  {
+    "id": 2689,
+    "name": "Lean on You &#8211; Single",
+    "slug": "lean-on-you-single",
+    "parent": 0,
+    "type": "simple",
+    "variation": "",
+    "permalink": "https://jahsonthescientist.com/shop/lean-on-you-single/",
+    "sku": "",
+    "short_description": "<p>Dutty Plush, Vessel &#8211; single</p>",
+    "description": "<p><strong>Lean On You – Metadata sheet</strong> Lean On You – Metadata sheet Title: Lean on You (prod. Silly Crystal) Artist/Interpret: Jahson The Scientist Length: 2:37 Producer: Florian Kittner Label: 9 Star Records Distributor/Vertrieb: CD Baby ISRC: usl4q2343643 EAN: 198025988998 Catalogue number: 9St 013 Composer: Florian Kittner Text writer: Jahson Tehuti 9 Star Records</p>",
+    "on_sale": false,
+    "prices": {
+      "price": "200",
+      "regular_price": "200",
+      "sale_price": "200",
+      "price_range": null,
+      "currency_code": "EUR",
+      "currency_symbol": "€",
+      "currency_minor_unit": 2,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": "",
+      "currency_prefix": "€ ",
+      "currency_suffix": ""
+    },
+    "price_html": "<span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&euro;</span>&nbsp;2,00</span>",
+    "average_rating": "0",
+    "review_count": 0,
+    "images": [
+      {
+        "id": 2692,
+        "src": "https://jahsonthescientist.com/wp-content/uploads/2023/09/JAHSON-LEAN_ON_YOU-COVER.jpg",
+        "thumbnail": "https://jahsonthescientist.com/wp-content/uploads/2023/09/JAHSON-LEAN_ON_YOU-COVER-300x300.jpg",
+        "srcset": "https://jahsonthescientist.com/wp-content/uploads/2023/09/JAHSON-LEAN_ON_YOU-COVER.jpg 2000w, https://jahsonthescientist.com/wp-content/uploads/2023/09/JAHSON-LEAN_ON_YOU-COVER-1280x1280.jpg 1280w, https://jahsonthescientist.com/wp-content/uploads/2023/09/JAHSON-LEAN_ON_YOU-COVER-980x980.jpg 980w, https://jahsonthescientist.com/wp-content/uploads/2023/09/JAHSON-LEAN_ON_YOU-COVER-480x480.jpg 480w",
+        "sizes": "(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2000px, 100vw",
+        "thumbnail_srcset": "",
+        "thumbnail_sizes": "",
+        "name": "JAHSON-LEAN_ON_YOU-COVER",
+        "alt": ""
+      }
+    ],
+    "categories": [
+      {
+        "id": 86,
+        "name": "Music",
+        "slug": "musics",
+        "link": "https://jahsonthescientist.com/product-category/musics/"
+      },
+      {
+        "id": 69,
+        "name": "Singles",
+        "slug": "music-singles",
+        "link": "https://jahsonthescientist.com/product-category/music-singles/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 76,
+        "name": "Lean on You - Single",
+        "slug": "lean-on-you-single",
+        "link": "https://jahsonthescientist.com/product-tag/lean-on-you-single/"
+      },
+      {
+        "id": 73,
+        "name": "single",
+        "slug": "single",
+        "link": "https://jahsonthescientist.com/product-tag/single/"
+      }
+    ],
+    "brands": [],
+    "attributes": [
+      {
+        "id": 2,
+        "name": "Music",
+        "taxonomy": "pa_music",
+        "has_variations": false,
+        "terms": [
+          {
+            "id": 84,
+            "name": "Music",
+            "slug": "music"
+          }
+        ]
+      }
+    ],
+    "variations": [],
+    "grouped_products": [],
+    "has_options": false,
+    "is_purchasable": true,
+    "is_in_stock": true,
+    "is_on_backorder": false,
+    "low_stock_remaining": null,
+    "stock_availability": {
+      "text": "",
+      "class": "in-stock"
+    },
+    "sold_individually": false,
+    "weight": "",
+    "dimensions": {
+      "length": "",
+      "width": "",
+      "height": ""
+    },
+    "formatted_weight": "N/A",
+    "formatted_dimensions": "N/A",
+    "add_to_cart": {
+      "text": "Add to basket",
+      "description": "Add to basket: &ldquo;Lean on You &#8211; Single&rdquo;",
+      "url": "/wp-json/wc/store/v1/products?per_page=100&#038;add-to-cart=2689",
+      "single_text": "Add to basket",
+      "minimum": 1,
+      "maximum": 9999,
+      "multiple_of": 1
+    },
+    "is_password_protected": false,
+    "extensions": {},
+    "_links": {
+      "self": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products/2689",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products"
+        }
+      ],
+      "related": [
+        {
+          "embeddable": true,
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products?related=2689&per_page=10"
+        }
+      ]
+    },
+    "clean_description": "<p class=\"micro\">ABOUT THIS RELEASE / PRODUCT</p><p><strong>Lean On You – Metadata sheet</strong> Lean On You – Metadata sheet Title: Lean on You (prod. Silly Crystal) Artist/Interpret: Jahson The Scientist Length: 2:37 Producer: Florian Kittner Label: 9 Star Records Distributor/Vertrieb: CD Baby ISRC: usl4q2343643 EAN: 198025988998 Catalogue number: 9St 013 Composer: Florian Kittner Text writer: Jahson Tehuti 9 Star Records</p>\n\t\t\t\t\n\t\t\t",
+    "clean_short": "<p>Lean on You — Single</p>",
+    "local_image": "/assets/shop-product-7.jpg"
+  },
+  {
+    "id": 2980,
+    "name": "Hybreed &#8211; Single",
+    "slug": "hybreed-single",
+    "parent": 0,
+    "type": "simple",
+    "variation": "",
+    "permalink": "https://jahsonthescientist.com/shop/hybreed-single/",
+    "sku": "",
+    "short_description": "",
+    "description": "<div class=\"tralbumData tralbum-about\">\n<p>HYBREED (32 bit version), produced by Mez, is all about claiming your space. We all have our lane, being true to you puts you on your personal highway. So we say, HYBREED is our way.</p>\n<p>The Scientist reminds us that our value is within us &#8220;I&#8217;m not big on denim, my genes legend, imagine John Lennon walking in the streets again&#8221;</p>\n<p>The authentic you doesn&#8217;t need someone elses lane. We do us and move onto our personal highway &#8211; The Hybreed way</p>\n<p>&#8220;I be irie, hybreed, never been a hybrid&#8221;</p>\n</div>\n<div></div>\n<div class=\"tralbumData tralbum-credits\">Released on 14. April 2023<br />\nLyrics written and performed by Jahson The Scientist<br />\nProduced by Mez<br />\nCover art Graphics by KMDC<br />\n9 Star Records</div>",
+    "on_sale": false,
+    "prices": {
+      "price": "200",
+      "regular_price": "200",
+      "sale_price": "200",
+      "price_range": null,
+      "currency_code": "EUR",
+      "currency_symbol": "€",
+      "currency_minor_unit": 2,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": "",
+      "currency_prefix": "€ ",
+      "currency_suffix": ""
+    },
+    "price_html": "<span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&euro;</span>&nbsp;2,00</span>",
+    "average_rating": "0",
+    "review_count": 0,
+    "images": [
+      {
+        "id": 2981,
+        "src": "https://jahsonthescientist.com/wp-content/uploads/2024/02/1200x1200bf-60.jpeg",
+        "thumbnail": "https://jahsonthescientist.com/wp-content/uploads/2024/02/1200x1200bf-60-300x300.jpeg",
+        "srcset": "https://jahsonthescientist.com/wp-content/uploads/2024/02/1200x1200bf-60.jpeg 1200w, https://jahsonthescientist.com/wp-content/uploads/2024/02/1200x1200bf-60-980x980.jpeg 980w, https://jahsonthescientist.com/wp-content/uploads/2024/02/1200x1200bf-60-480x480.jpeg 480w",
+        "sizes": "(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1200px, 100vw",
+        "thumbnail_srcset": "",
+        "thumbnail_sizes": "",
+        "name": "1200x1200bf-60",
+        "alt": ""
+      }
+    ],
+    "categories": [
+      {
+        "id": 86,
+        "name": "Music",
+        "slug": "musics",
+        "link": "https://jahsonthescientist.com/product-category/musics/"
+      },
+      {
+        "id": 69,
+        "name": "Singles",
+        "slug": "music-singles",
+        "link": "https://jahsonthescientist.com/product-category/music-singles/"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [
+      {
+        "id": 2,
+        "name": "Music",
+        "taxonomy": "pa_music",
+        "has_variations": false,
+        "terms": [
+          {
+            "id": 84,
+            "name": "Music",
+            "slug": "music"
+          }
+        ]
+      }
+    ],
+    "variations": [],
+    "grouped_products": [],
+    "has_options": false,
+    "is_purchasable": true,
+    "is_in_stock": true,
+    "is_on_backorder": false,
+    "low_stock_remaining": null,
+    "stock_availability": {
+      "text": "",
+      "class": "in-stock"
+    },
+    "sold_individually": false,
+    "weight": "",
+    "dimensions": {
+      "length": "",
+      "width": "",
+      "height": ""
+    },
+    "formatted_weight": "N/A",
+    "formatted_dimensions": "N/A",
+    "add_to_cart": {
+      "text": "Add to basket",
+      "description": "Add to basket: &ldquo;Hybreed &#8211; Single&rdquo;",
+      "url": "/wp-json/wc/store/v1/products?per_page=100&#038;add-to-cart=2980",
+      "single_text": "Add to basket",
+      "minimum": 1,
+      "maximum": 9999,
+      "multiple_of": 1
+    },
+    "is_password_protected": false,
+    "extensions": {},
+    "_links": {
+      "self": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products/2980",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products"
+        }
+      ],
+      "related": [
+        {
+          "embeddable": true,
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products?related=2980&per_page=10"
+        }
+      ]
+    },
+    "clean_description": "<p class=\"micro\">ABOUT THIS RELEASE / PRODUCT</p><p>HYBREED (32 bit version), produced by Mez, is all about claiming your space. We all have our lane, being true to you puts you on your personal highway. So we say, HYBREED is our way.</p>\n<p>The Scientist reminds us that our value is within us “I’m not big on denim, my genes legend, imagine John Lennon walking in the streets again”</p>\n<p>The authentic you doesn’t need someone elses lane. We do us and move onto our personal highway – The Hybreed way</p>\n<p>“I be irie, hybreed, never been a hybrid”</p>\n\n\nReleased on 14. April 2023<br>\nLyrics written and performed by Jahson The Scientist<br>\nProduced by Mez<br>\nCover art Graphics by KMDC<br>\n9 Star Records\n\t\t\t\t\n\t\t\t",
+    "clean_short": "<p></p>",
+    "local_image": "/assets/shop-product-8.jpg"
+  },
+  {
+    "id": 2518,
+    "name": "No Doubt EP",
+    "slug": "no-doubt-ep",
+    "parent": 0,
+    "type": "simple",
+    "variation": "",
+    "permalink": "https://jahsonthescientist.com/shop/no-doubt-ep/",
+    "sku": "",
+    "short_description": "",
+    "description": "<p>[et_pb_section fb_built=&#8221;1&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;0px||||false|false&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_row _builder_version=&#8221;4.16&#8243; background_size=&#8221;initial&#8221; background_position=&#8221;top_left&#8221; background_repeat=&#8221;repeat&#8221; width=&#8221;100%&#8221; custom_padding=&#8221;0px||0px||false|false&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_column type=&#8221;4_4&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_breadcrumb _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_breadcrumb][et_pb_wc_cart_notice _builder_version=&#8221;4.19.2&#8243; background_color=&#8221;#000000&#8243; custom_button=&#8221;on&#8221; button_text_color=&#8221;#000000&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_cart_notice][/et_pb_column][/et_pb_row][et_pb_row column_structure=&#8221;1_2,1_2&#8243; _builder_version=&#8221;4.16&#8243; background_size=&#8221;initial&#8221; background_position=&#8221;top_left&#8221; background_repeat=&#8221;repeat&#8221; width=&#8221;100%&#8221; custom_padding=&#8221;0px||||false|false&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_column type=&#8221;1_2&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_images _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_images][/et_pb_column][et_pb_column type=&#8221;1_2&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_title _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_title][et_pb_wc_rating _builder_version=&#8221;4.19.2&#8243; rating_text_color=&#8221;#000000&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_rating][et_pb_wc_price _builder_version=&#8221;4.19.2&#8243; body_text_color=&#8221;#000000&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_price][et_pb_wc_description _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_description][et_pb_wc_add_to_cart _builder_version=&#8221;4.19.2&#8243; custom_button=&#8221;on&#8221; button_text_color=&#8221;#000000&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_add_to_cart][et_pb_wc_meta _builder_version=&#8221;4.19.2&#8243; body_text_color=&#8221;#000000&#8243; body_font_size=&#8221;17px&#8221; link_font=&#8221;||||on||||&#8221; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_meta][/et_pb_column][/et_pb_row][et_pb_row _builder_version=&#8221;4.16&#8243; background_size=&#8221;initial&#8221; background_position=&#8221;top_left&#8221; background_repeat=&#8221;repeat&#8221; width=&#8221;100%&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_column type=&#8221;4_4&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_tabs _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;]\t\t\t\t\t[/et_pb_wc_tabs][et_pb_wc_upsells _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_upsells][et_pb_wc_related_products _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_related_products][/et_pb_column][/et_pb_row][/et_pb_section]</p>",
+    "on_sale": false,
+    "prices": {
+      "price": "700",
+      "regular_price": "700",
+      "sale_price": "700",
+      "price_range": null,
+      "currency_code": "EUR",
+      "currency_symbol": "€",
+      "currency_minor_unit": 2,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": "",
+      "currency_prefix": "€ ",
+      "currency_suffix": ""
+    },
+    "price_html": "<span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&euro;</span>&nbsp;7,00</span>",
+    "average_rating": "0",
+    "review_count": 0,
+    "images": [
+      {
+        "id": 2523,
+        "src": "https://jahsonthescientist.com/wp-content/uploads/2022/12/01-Season-flip-remix-mp3-mp3-image.png",
+        "thumbnail": "https://jahsonthescientist.com/wp-content/uploads/2022/12/01-Season-flip-remix-mp3-mp3-image-300x300.png",
+        "srcset": "https://jahsonthescientist.com/wp-content/uploads/2022/12/01-Season-flip-remix-mp3-mp3-image.png 1969w, https://jahsonthescientist.com/wp-content/uploads/2022/12/01-Season-flip-remix-mp3-mp3-image-1280x1280.png 1280w, https://jahsonthescientist.com/wp-content/uploads/2022/12/01-Season-flip-remix-mp3-mp3-image-980x980.png 980w, https://jahsonthescientist.com/wp-content/uploads/2022/12/01-Season-flip-remix-mp3-mp3-image-480x480.png 480w",
+        "sizes": "(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1969px, 100vw",
+        "thumbnail_srcset": "",
+        "thumbnail_sizes": "",
+        "name": "",
+        "alt": ""
+      }
+    ],
+    "categories": [
+      {
+        "id": 70,
+        "name": "EPs/Albums",
+        "slug": "music-eps-albums",
+        "link": "https://jahsonthescientist.com/product-category/music-eps-albums/"
+      },
+      {
+        "id": 86,
+        "name": "Music",
+        "slug": "musics",
+        "link": "https://jahsonthescientist.com/product-category/musics/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 72,
+        "name": "EP",
+        "slug": "ep",
+        "link": "https://jahsonthescientist.com/product-tag/ep/"
+      },
+      {
+        "id": 71,
+        "name": "No Doubt",
+        "slug": "no-doubt",
+        "link": "https://jahsonthescientist.com/product-tag/no-doubt/"
+      }
+    ],
+    "brands": [],
+    "attributes": [
+      {
+        "id": 2,
+        "name": "Music",
+        "taxonomy": "pa_music",
+        "has_variations": false,
+        "terms": [
+          {
+            "id": 84,
+            "name": "Music",
+            "slug": "music"
+          }
+        ]
+      }
+    ],
+    "variations": [],
+    "grouped_products": [],
+    "has_options": false,
+    "is_purchasable": true,
+    "is_in_stock": true,
+    "is_on_backorder": false,
+    "low_stock_remaining": null,
+    "stock_availability": {
+      "text": "",
+      "class": "in-stock"
+    },
+    "sold_individually": true,
+    "weight": "",
+    "dimensions": {
+      "length": "",
+      "width": "",
+      "height": ""
+    },
+    "formatted_weight": "N/A",
+    "formatted_dimensions": "N/A",
+    "add_to_cart": {
+      "text": "Add to basket",
+      "description": "Add to basket: &ldquo;No Doubt EP&rdquo;",
+      "url": "/wp-json/wc/store/v1/products?per_page=100&#038;add-to-cart=2518",
+      "single_text": "Add to basket",
+      "minimum": 1,
+      "maximum": 1,
+      "multiple_of": 1
+    },
+    "is_password_protected": false,
+    "extensions": {},
+    "_links": {
+      "self": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products/2518",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products"
+        }
+      ],
+      "related": [
+        {
+          "embeddable": true,
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products?related=2518&per_page=10"
+        }
+      ]
+    },
+    "clean_description": "<p class=\"micro\">ABOUT THIS RELEASE / PRODUCT</p><p>No Doubt EP (Ep, Booklet with lyrics, Cover Art)</p>\n<p>Lyrics written and performed by Jahson The Scientist<br>\nProduced by Flip(Texta) / Track 1<br>\nProduced by Mez / Track 2,4<br>\nProduced by Drew Track 5<br>\nCuts by Dj Kapazunda / Track 1,5<br>\nMastered by Cohen Yusha<br>\nArt by Aindebo<br>\nGraphics by Design on Dimand</p>\n\n\t\t\t\t\n\t\t\t",
+    "clean_short": "<p></p>",
+    "local_image": "/assets/shop-product-9.jpg"
+  },
+  {
+    "id": 2504,
+    "name": "Dutty Water, Plush Vessel &#8211; Single",
+    "slug": "dutty-water-plush-vessel-original",
+    "parent": 0,
+    "type": "simple",
+    "variation": "",
+    "permalink": "https://jahsonthescientist.com/shop/dutty-water-plush-vessel-original/",
+    "sku": "",
+    "short_description": "<p>Dutty Plush, Vessel &#8211; single</p>",
+    "description": "<p>[et_pb_section fb_built=&#8221;1&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;0px||||false|false&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_row _builder_version=&#8221;4.16&#8243; background_size=&#8221;initial&#8221; background_position=&#8221;top_left&#8221; background_repeat=&#8221;repeat&#8221; width=&#8221;100%&#8221; custom_padding=&#8221;0px||0px||false|false&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_column type=&#8221;4_4&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_breadcrumb _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_breadcrumb][et_pb_wc_cart_notice _builder_version=&#8221;4.19.2&#8243; background_color=&#8221;#000000&#8243; custom_button=&#8221;on&#8221; button_text_color=&#8221;#000000&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_cart_notice][/et_pb_column][/et_pb_row][et_pb_row column_structure=&#8221;1_2,1_2&#8243; _builder_version=&#8221;4.16&#8243; background_size=&#8221;initial&#8221; background_position=&#8221;top_left&#8221; background_repeat=&#8221;repeat&#8221; width=&#8221;100%&#8221; custom_padding=&#8221;0px||||false|false&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_column type=&#8221;1_2&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_images _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_images][/et_pb_column][et_pb_column type=&#8221;1_2&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_title _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_title][et_pb_wc_rating product=&#8221;2504&#8243; _builder_version=&#8221;4.19.2&#8243; rating_text_color=&#8221;#000000&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_rating][et_pb_wc_price _builder_version=&#8221;4.19.2&#8243; body_text_color=&#8221;#000000&#8243; body_font_size=&#8221;43px&#8221; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_price][et_pb_wc_description product=&#8221;2504&#8243; description_type=&#8221;description&#8221; _builder_version=&#8221;4.19.2&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_description][et_pb_wc_add_to_cart _builder_version=&#8221;4.19.2&#8243; custom_button=&#8221;on&#8221; button_text_color=&#8221;#000000&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_add_to_cart][et_pb_wc_meta _builder_version=&#8221;4.19.2&#8243; body_text_color=&#8221;#000000&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_meta][/et_pb_column][/et_pb_row][et_pb_row _builder_version=&#8221;4.16&#8243; background_size=&#8221;initial&#8221; background_position=&#8221;top_left&#8221; background_repeat=&#8221;repeat&#8221; width=&#8221;100%&#8221; global_colors_info=&#8221;{}&#8221;][et_pb_column type=&#8221;4_4&#8243; _builder_version=&#8221;4.16&#8243; custom_padding=&#8221;|||&#8221; global_colors_info=&#8221;{}&#8221; custom_padding__hover=&#8221;|||&#8221;][et_pb_wc_tabs _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;]\t\t\t\t\t[/et_pb_wc_tabs][et_pb_wc_upsells _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_upsells][et_pb_wc_related_products _builder_version=&#8221;4.16&#8243; global_colors_info=&#8221;{}&#8221;][/et_pb_wc_related_products][/et_pb_column][/et_pb_row][/et_pb_section]</p>",
+    "on_sale": false,
+    "prices": {
+      "price": "500",
+      "regular_price": "500",
+      "sale_price": "500",
+      "price_range": null,
+      "currency_code": "EUR",
+      "currency_symbol": "€",
+      "currency_minor_unit": 2,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": "",
+      "currency_prefix": "€ ",
+      "currency_suffix": ""
+    },
+    "price_html": "<span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&euro;</span>&nbsp;5,00</span>",
+    "average_rating": "0",
+    "review_count": 0,
+    "images": [
+      {
+        "id": 2506,
+        "src": "https://jahsonthescientist.com/wp-content/uploads/2022/12/JAH_SPOTIFY_SINGLE_COVER-scaled.jpg",
+        "thumbnail": "https://jahsonthescientist.com/wp-content/uploads/2022/12/JAH_SPOTIFY_SINGLE_COVER-scaled-300x300.jpg",
+        "srcset": "https://jahsonthescientist.com/wp-content/uploads/2022/12/JAH_SPOTIFY_SINGLE_COVER-scaled.jpg 2560w, https://jahsonthescientist.com/wp-content/uploads/2022/12/JAH_SPOTIFY_SINGLE_COVER-1280x1280.jpg 1280w, https://jahsonthescientist.com/wp-content/uploads/2022/12/JAH_SPOTIFY_SINGLE_COVER-980x980.jpg 980w, https://jahsonthescientist.com/wp-content/uploads/2022/12/JAH_SPOTIFY_SINGLE_COVER-480x480.jpg 480w",
+        "sizes": "(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw",
+        "thumbnail_srcset": "",
+        "thumbnail_sizes": "",
+        "name": "SINGLE_COVER",
+        "alt": ""
+      }
+    ],
+    "categories": [
+      {
+        "id": 86,
+        "name": "Music",
+        "slug": "musics",
+        "link": "https://jahsonthescientist.com/product-category/musics/"
+      },
+      {
+        "id": 69,
+        "name": "Singles",
+        "slug": "music-singles",
+        "link": "https://jahsonthescientist.com/product-category/music-singles/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 74,
+        "name": "Dutty Water",
+        "slug": "dutty-water",
+        "link": "https://jahsonthescientist.com/product-tag/dutty-water/"
+      },
+      {
+        "id": 75,
+        "name": "Plush Vessel",
+        "slug": "plush-vessel",
+        "link": "https://jahsonthescientist.com/product-tag/plush-vessel/"
+      },
+      {
+        "id": 73,
+        "name": "single",
+        "slug": "single",
+        "link": "https://jahsonthescientist.com/product-tag/single/"
+      }
+    ],
+    "brands": [],
+    "attributes": [
+      {
+        "id": 2,
+        "name": "Music",
+        "taxonomy": "pa_music",
+        "has_variations": false,
+        "terms": [
+          {
+            "id": 84,
+            "name": "Music",
+            "slug": "music"
+          }
+        ]
+      }
+    ],
+    "variations": [],
+    "grouped_products": [],
+    "has_options": false,
+    "is_purchasable": true,
+    "is_in_stock": true,
+    "is_on_backorder": false,
+    "low_stock_remaining": null,
+    "stock_availability": {
+      "text": "",
+      "class": "in-stock"
+    },
+    "sold_individually": false,
+    "weight": "",
+    "dimensions": {
+      "length": "",
+      "width": "",
+      "height": ""
+    },
+    "formatted_weight": "N/A",
+    "formatted_dimensions": "N/A",
+    "add_to_cart": {
+      "text": "Add to basket",
+      "description": "Add to basket: &ldquo;Dutty Water, Plush Vessel &#8211; Single&rdquo;",
+      "url": "/wp-json/wc/store/v1/products?per_page=100&#038;add-to-cart=2504",
+      "single_text": "Add to basket",
+      "minimum": 1,
+      "maximum": 9999,
+      "multiple_of": 1
+    },
+    "is_password_protected": false,
+    "extensions": {},
+    "_links": {
+      "self": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products/2504",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products"
+        }
+      ],
+      "related": [
+        {
+          "embeddable": true,
+          "href": "https://jahsonthescientist.com/wp-json/wc/store/v1/products?related=2504&per_page=10"
+        }
+      ]
+    },
+    "clean_description": "<p class=\"micro\">ABOUT THIS RELEASE / PRODUCT</p><p><strong>Dutty Water, Plush Vessel - single (includes original, radio full length, radio, instrumental)</strong></p>\n<p>Lyrics written and performed by Jahson The Scientist<br>\nProduced by Harry Dean Lewis<br>\nCo-produced by Florian Jauker &amp; Rory O'Hara<br>\nMixed &amp; Mastered by Drew Horley<br>\nCover art Graphics by KMDC<br>\n9 Star Records</p>\n<p> </p>\n\n\t\t\t\t\n\t\t\t",
+    "clean_short": "<p>Dutty Plush, Vessel – single</p>",
+    "local_image": "/assets/shop-product-10.jpg"
+  }
+]

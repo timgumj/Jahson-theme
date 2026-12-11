@@ -1,0 +1,6 @@
+assets/
+node_modules/
+vendor/
+dist/
+data/
+package-lock.json

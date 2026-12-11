@@ -1,0 +1,88 @@
+.jts-theme-mc4wp-embed {
+	display: block;
+	width: 100%;
+	font:
+		14px/1.5 'Roboto Mono',
+		monospace;
+}
+.jts-theme-mc4wp-embed .mc4wp-form {
+	margin: 0;
+	background: transparent;
+	color: #f4f4ef;
+}
+.jts-theme-mc4wp-embed .mc4wp-form-fields {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+	align-items: flex-end;
+}
+.jts-theme-mc4wp-embed .mc4wp-form-fields > p:has(input[type='email']),
+.jts-theme-mc4wp-embed .mc4wp-form-fields > p:has(input[type='text']) {
+	flex: 1 1 180px;
+	min-width: 0;
+	margin: 0;
+}
+.jts-theme-mc4wp-embed label {
+	display: block;
+	margin-bottom: 7px;
+	font:
+		11px/1.5 'Roboto Mono',
+		monospace;
+	text-transform: uppercase;
+}
+.jts-theme-mc4wp-embed input[type='email'],
+.jts-theme-mc4wp-embed input[type='text'] {
+	width: 100%;
+	max-width: 100%;
+	border: 0;
+	border-bottom: 1px solid #e4ff5e;
+	border-radius: 0;
+	padding: 12px 0;
+	background: transparent;
+	color: #f4f4ef;
+	font:
+		14px/1.5 'Roboto Mono',
+		monospace;
+	box-sizing: border-box;
+}
+.jts-theme-mc4wp-embed input::placeholder {
+	color: #aaa;
+}
+.jts-theme-mc4wp-embed input:focus {
+	outline: 1px solid #e4ff5e;
+	outline-offset: 4px;
+}
+.jts-theme-mc4wp-embed input[type='submit'],
+.jts-theme-mc4wp-embed button[type='submit'] {
+	appearance: none;
+	border: 0;
+	border-bottom: 1px solid #e4ff5e;
+	border-radius: 0;
+	background: transparent;
+	color: #e4ff5e;
+	padding: 12px 0;
+	cursor: pointer;
+	font:
+		11px/1.5 'Roboto Mono',
+		monospace;
+}
+.jts-theme-mc4wp-embed .mc4wp-response {
+	margin-top: 12px;
+	font:
+		12px/1.5 'Roboto Mono',
+		monospace;
+}
+.jts-theme-mc4wp-embed .mc4wp-response p {
+	font-size: 12px !important;
+	line-height: 1.5 !important;
+}
+.jts-theme-mc4wp-embed .mc4wp-form-fields > p:has(input[type='checkbox']),
+.jts-theme-mc4wp-embed .mc4wp-form-fields > p:has(input[type='radio']) {
+	flex-basis: 100%;
+}
+@media (max-width: 700px) {
+	.jts-theme-mc4wp-embed .mc4wp-form-fields > p:has(input[type='email']),
+	.jts-theme-mc4wp-embed .mc4wp-form-fields > p:has(input[type='text']) {
+		flex-basis: 100%;
+	}
+}

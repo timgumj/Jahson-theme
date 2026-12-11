@@ -1,0 +1,330 @@
+body.shop-page {
+	overflow-x: hidden;
+}
+.shop-topbar {
+	position: relative;
+	inset: auto;
+	padding: 15px 18px;
+	gap: 20px;
+}
+.shop-tagline {
+	text-align: center;
+}
+.shop-headline {
+	padding: 7px 18px 0;
+}
+.shop-title-row {
+	display: flex;
+	gap: 1.1vw;
+	align-items: center;
+	white-space: nowrap;
+	font-family: 'GT CB', Impact, sans-serif;
+	font-size: 18vw;
+	line-height: 0.82;
+	letter-spacing: -0.04em;
+	text-transform: uppercase;
+	font-weight: 900;
+}
+.shop-title-row img {
+	height: 12.6vw;
+	object-fit: cover;
+	width: 17vw;
+	flex-shrink: 0;
+	filter: brightness(0.85);
+}
+.shop-title-row:first-child {
+	font-size: 16.5vw;
+}
+.shop-title-row:first-child img {
+	width: 17vw;
+}
+.shop-title-row:nth-child(2) img {
+	width: 20vw;
+}
+.shop-title-row:last-child img {
+	width: 24vw;
+	height: 12.9vw;
+}
+.shop-title-row:last-child {
+	justify-content: flex-start;
+}
+.shop-title-row .shop-hero-words {
+	filter: url(#heading-tv-grain);
+}
+.shop-catalogue {
+	padding: 45px 18px 0;
+}
+.shop-filters {
+	display: flex;
+	gap: 24px;
+	margin: 0 0 30px;
+	align-items: center;
+	flex-wrap: wrap;
+}
+.shop-filters button {
+	padding: 5px 0;
+	border: 0;
+	border-bottom: 1px solid transparent;
+	background: none;
+	cursor: pointer;
+	text-transform: uppercase;
+	font-family: 'Roboto Mono';
+	font-size: 10px;
+}
+.shop-filters button[aria-pressed='true'] {
+	border-bottom-color: #f4f4ef;
+}
+.shop-filters button:hover {
+	color: #e4ff5e;
+}
+.product-count {
+	margin-left: auto;
+}
+.shop-grid-layout {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	column-gap: 1vw;
+	row-gap: 45px;
+}
+.shop-item {
+	grid-row: var(--row);
+	grid-column: var(--col);
+	min-width: 0;
+}
+.shop-product {
+	display: block;
+}
+.product-photo {
+	aspect-ratio: 4/5;
+	position: relative;
+	overflow: hidden;
+	background: #191919;
+}
+.product-photo img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+	transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.shop-item[data-category='music'] .product-photo img {
+	object-fit: contain;
+}
+.shop-product:hover img {
+	transform: scale(1.035);
+}
+.product-open {
+	position: absolute;
+	inset: auto 10px 12px;
+	display: flex;
+	justify-content: space-between;
+	background: #101010e8;
+	padding: 10px;
+	color: #fff;
+	opacity: 0;
+	transform: translateY(8px);
+	transition: 0.25s;
+}
+.shop-product:hover .product-open,
+.shop-product:focus-visible .product-open {
+	opacity: 1;
+	transform: none;
+}
+.product-meta {
+	display: flex;
+	justify-content: space-between;
+	align-items: start;
+	gap: 10px;
+	padding-top: 8px;
+	font-size: 9px;
+}
+.product-meta h3 {
+	font: inherit;
+	line-height: 1.4;
+	letter-spacing: 0;
+	max-width: 78%;
+	margin: 0;
+}
+.product-meta > span {
+	white-space: nowrap;
+}
+.shop-grid-layout.is-filtered .shop-item {
+	grid-row: auto;
+	grid-column: auto;
+}
+.shop-item[hidden] {
+	display: none;
+}
+.sound-section {
+	padding: 170px 18px 150px;
+}
+.sound-heading {
+	font-size: 19vw !important;
+	text-align: center;
+	line-height: 0.8 !important;
+	margin: 0 auto 35px !important;
+	max-width: 100%;
+	letter-spacing: -0.045em !important;
+}
+.sound-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	border-top: 1px solid #fff2;
+	border-left: 1px solid #fff2;
+}
+.sound-note {
+	position: relative;
+	min-height: 240px;
+	padding: 18px 20px 55px;
+	border-right: 1px solid #fff2;
+	border-bottom: 1px solid #fff2;
+}
+.sound-note h3 {
+	font: inherit;
+	font-family: 'Roboto Mono';
+	font-size: 10px;
+	line-height: 1.35;
+	margin-bottom: 18px;
+	max-width: 250px;
+}
+.sound-note p {
+	max-width: 250px;
+	line-height: 1.45;
+	margin: 0;
+}
+.note-price {
+	position: absolute;
+	right: 18px;
+	bottom: 17px;
+	font-family: 'GT CB';
+	font-size: 32px;
+	line-height: 1;
+	color: #999;
+}
+.note-arrow {
+	position: absolute;
+	bottom: 21px;
+	left: 20px;
+	font-size: 16px;
+	opacity: 0;
+}
+.sound-note:hover {
+	background: #171717;
+}
+.sound-note:hover .note-arrow {
+	opacity: 1;
+}
+.shop-footnote {
+	display: flex;
+	justify-content: space-between;
+	gap: 30px;
+	margin: 30px 0 0;
+	line-height: 1.6;
+}
+.shop-footnote span {
+	max-width: 330px;
+}
+.shop-page .closing h2 {
+	font-size: 21vw;
+}
+.shop-page .closing .cut-line {
+	display: block;
+}
+.shop-page footer {
+	position: relative;
+}
+@media (max-width: 700px) {
+	.shop-topbar {
+		padding: 14px 12px;
+	}
+	.shop-tagline {
+		display: none;
+	}
+	.shop-headline {
+		padding: 12px 10px 0;
+	}
+	.shop-title-row {
+		font-size: 18vw;
+		gap: 1vw;
+		line-height: 0.88;
+	}
+	.shop-title-row:first-child {
+		font-size: 16.5vw;
+	}
+	.shop-title-row img {
+		height: 13vw;
+	}
+	.shop-title-row:last-child img {
+		height: 13vw;
+	}
+	.shop-catalogue {
+		padding: 35px 12px 0;
+	}
+	.shop-filters {
+		gap: 17px;
+		margin-bottom: 25px;
+	}
+	.shop-filters button {
+		font-size: 9px;
+	}
+	.product-count {
+		font-size: 8px;
+		width: 100%;
+		margin-left: 0;
+	}
+	.shop-grid-layout {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 28px 12px;
+	}
+	.shop-item {
+		grid-row: auto;
+		grid-column: auto;
+	}
+	.shop-item:nth-child(4n + 2) {
+		margin-top: 45px;
+	}
+	.product-meta {
+		font-size: 8px;
+		flex-direction: column;
+		gap: 5px;
+	}
+	.product-meta h3 {
+		max-width: 100%;
+	}
+	.sound-section {
+		padding: 100px 12px 80px;
+	}
+	.sound-heading {
+		font-size: 20vw !important;
+		margin-bottom: 30px !important;
+	}
+	.sound-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+	.sound-note {
+		min-height: 245px;
+		padding: 14px 12px 55px;
+	}
+	.sound-note h3 {
+		font-size: 8px;
+	}
+	.sound-note p {
+		font-size: 8px;
+	}
+	.note-price {
+		font-size: 26px;
+		right: 12px;
+	}
+	.shop-footnote {
+		flex-direction: column;
+		font-size: 8px;
+	}
+	.product-open {
+		display: none;
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.product-photo img {
+		transition: none;
+	}
+}

@@ -1,0 +1,41 @@
+/* Shared action colour. Page headers, navigation and LIVE rows keep their styles. */
+:root {
+	--action-green: #e4ff5e;
+}
+main a:not(.show-row),
+main button,
+footer a {
+	color: var(--action-green);
+}
+main a:not(.show-row) {
+	border-color: var(--action-green);
+}
+main a:not(.show-row) .arrow,
+footer a .arrow {
+	color: var(--action-green);
+}
+main a:not(.show-row):hover,
+main a:not(.show-row):focus-visible,
+footer a:hover,
+footer a:focus-visible {
+	color: var(--action-green);
+}
+main .text-link,
+main .streaming a {
+	border-bottom-color: var(--action-green);
+}
+main .shop-filters button[aria-pressed='true'] {
+	border-bottom-color: var(--action-green);
+}
+main .shop-filters button[aria-pressed='false'] {
+	border-bottom-color: transparent;
+}
+main .release-card .release-name,
+main .product-open,
+main .sound-note .note-price {
+	color: var(--action-green);
+}
+main .shop-product .product-meta,
+main .shop-product .product-meta h3 {
+	color: var(--action-green);
+}

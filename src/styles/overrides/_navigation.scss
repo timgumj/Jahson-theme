@@ -1,0 +1,325 @@
+/* Final component rules; retained selectors support already imported pages. */
+
+.unified-header .header-brand,
+.unified-header .header-brand:hover,
+.unified-header .header-brand:focus-visible {
+	color: #e4ff5e;
+}
+@media (max-width: 700px) {
+	.unified-header .mode-switch {
+		margin-right: 8px;
+	}
+}
+.menu#menu {
+	background: #101010;
+	color: #f4f4ef;
+	height: 100dvh;
+	max-height: 100dvh;
+	padding: 20px 3vw;
+	overflow-y: auto;
+	overscroll-behavior: contain;
+}
+.menu#menu .menu-head {
+	min-height: 25px;
+}
+.menu#menu nav {
+	gap: clamp(3px, 1svh, 10px);
+	margin-top: clamp(12px, 2svh, 22px);
+	flex-shrink: 1;
+}
+.menu#menu nav a {
+	display: flex;
+	align-items: center;
+	gap: clamp(12px, 2vw, 30px);
+	font-size: clamp(28px, min(8.5vw, 8svh), 110px);
+	line-height: 0.98;
+	color: #f4f4ef;
+	padding: 0.015em 0;
+	margin: 0;
+}
+.menu#menu .menu-dot {
+	display: block;
+	width: 0.14em;
+	height: 0.14em;
+	border-radius: 50%;
+	background: currentColor;
+	flex-shrink: 0;
+}
+.menu#menu nav a.is-current,
+.menu#menu nav a:hover,
+.menu#menu nav a:focus-visible {
+	color: #e4ff5e;
+	background: transparent;
+}
+.menu#menu .menu-head a,
+.menu#menu .menu-close {
+	color: #f4f4ef;
+}
+.menu#menu > p.micro {
+	margin: clamp(10px, 2svh, 20px) 0 0;
+}
+.menu#menu .menu-socials {
+	gap: 8px 10px;
+	padding-top: 16px;
+}
+.menu#menu .menu-social {
+	padding: 8px 11px;
+	color: #f4f4ef;
+}
+.menu#menu .menu-social:hover {
+	color: #e4ff5e;
+	border-color: currentColor;
+}
+.admin-bar .menu#menu {
+	height: calc(100dvh - 32px);
+	max-height: calc(100dvh - 32px);
+}
+@media (max-width: 782px) {
+	.admin-bar .menu#menu {
+		height: calc(100dvh - 46px);
+		max-height: calc(100dvh - 46px);
+	}
+}
+@media (max-width: 700px) {
+	.menu#menu {
+		padding: 14px 16px;
+	}
+	.menu#menu nav {
+		gap: clamp(4px, 1svh, 9px);
+		margin-top: 16px;
+	}
+	.menu#menu nav a {
+		font-size: clamp(24px, min(10vw, 6.5svh), 60px);
+	}
+	.menu#menu .menu-socials {
+		gap: 7px;
+		padding-top: 14px;
+	}
+	.menu#menu .menu-social {
+		font-size: 9px;
+		padding: 6px 8px;
+		gap: 7px;
+	}
+	.menu#menu > p.micro {
+		font-size: 9px;
+		margin-top: 12px;
+	}
+}
+@media (max-height: 500px) {
+	.menu#menu {
+		padding-block: 10px;
+	}
+	.menu#menu nav {
+		gap: 3px;
+		margin-top: 8px;
+	}
+	.menu#menu nav a {
+		font-size: clamp(18px, 6svh, 32px);
+	}
+	.menu#menu > p.micro {
+		margin-top: 8px;
+	}
+	.menu#menu .menu-socials {
+		padding-top: 8px;
+		gap: 5px;
+	}
+	.menu#menu .menu-social {
+		padding: 4px 7px;
+		font-size: 8px;
+	}
+}
+.menu#menu .menu-head.micro {
+	margin-top: 0;
+}
+.menu#menu {
+	background: #e4ff5e;
+	color: #303326;
+	padding-top: 26px;
+}
+.menu#menu nav a {
+	color: #444735;
+}
+.menu#menu nav a.is-current,
+.menu#menu nav a:hover,
+.menu#menu nav a:focus-visible {
+	color: #000;
+	background: transparent;
+}
+.menu#menu .menu-head a,
+.menu#menu .menu-close {
+	color: #101010;
+}
+.menu#menu .menu-social {
+	color: #303326;
+	border-color: currentColor;
+}
+.menu#menu .menu-social:hover,
+.menu#menu .menu-social:focus-visible {
+	color: #000;
+	background: transparent;
+	border-color: #000;
+}
+.menu#menu .menu-head a:hover,
+.menu#menu .menu-head a:focus-visible {
+	color: #000;
+	background: transparent;
+}
+.menu#menu :is(a, button):focus-visible {
+	outline-color: #101010;
+}
+@media (max-width: 700px) {
+	.menu#menu {
+		padding-top: 20px;
+	}
+}
+@media (max-height: 500px) {
+	.menu#menu {
+		padding-top: 14px;
+	}
+}
+@media (min-width: 1025px) {
+	.unified-header .menu-toggle,
+	.unified-header .header-brand,
+	.unified-header .header-shop,
+	.unified-header .header-shop a {
+		color: #e4ff5e;
+	}
+	.unified-header .mode-switch,
+	.unified-header .mode-switch:hover {
+		color: #f4f4ef;
+	}
+}
+.menu#menu .menu-content {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: stretch;
+	flex: 1 0 auto;
+	gap: 18px;
+	min-height: min-content;
+	padding: 20px 0;
+}
+.menu#menu .menu-content nav {
+	margin: 0;
+}
+.menu#menu .menu-content > p.micro {
+	margin: 0;
+}
+.menu#menu .menu-content .menu-socials {
+	margin: 0;
+	padding: 0;
+	gap: 8px 10px;
+}
+.menu#menu .menu-dot {
+	display: none;
+}
+@media (max-width: 700px) {
+	.unified-header .mode-switch {
+		margin-right: 12px;
+	}
+	.unified-header {
+		gap: 3px;
+		padding-inline: 8px;
+	}
+	.header-shop {
+		gap: 4px;
+	}
+	.menu#menu .menu-content {
+		gap: 14px;
+		padding-block: 16px;
+	}
+}
+@media (max-width: 360px) {
+	.unified-header,
+	.unified-header .header-brand,
+	.unified-header .menu-toggle,
+	.unified-header .header-shop,
+	.unified-header .header-cart {
+		font-size: calc(var(--jts-type-header, 11px) - 1px) !important;
+		letter-spacing: -0.6px;
+	}
+	.unified-header .mode-switch {
+		font-size: calc(var(--jts-type-mode, 10px) - 1px) !important;
+		letter-spacing: -0.6px;
+		gap: 2px;
+		margin-right: 8px;
+	}
+	.unified-header {
+		padding-inline: 6px;
+		gap: 2px;
+	}
+	.header-cart {
+		min-width: 25px;
+	}
+	.mode-dot {
+		width: 7px;
+		height: 7px;
+	}
+}
+@media (max-height: 500px) {
+	.menu#menu .menu-content {
+		gap: 8px;
+		padding-block: 8px;
+	}
+}
+
+@media (max-width: 360px) {
+	:root .unified-header,
+	:root .unified-header .header-brand,
+	:root .unified-header .menu-toggle,
+	:root .unified-header .header-shop,
+	:root .unified-header .header-cart {
+		font-size: calc(var(--jts-type-header, 11px) - 1px) !important;
+	}
+	:root .unified-header .mode-switch {
+		font-size: calc(var(--jts-type-mode, 10px) - 1px) !important;
+	}
+}
+@media (min-width: 1025px) and (max-width: 1100px) {
+	:root .unified-header,
+	:root .unified-header .header-brand,
+	:root .unified-header .menu-toggle,
+	:root .unified-header .header-shop,
+	:root .unified-header .header-cart {
+		font-size: calc(var(--jts-type-header, 13px) - 2px) !important;
+	}
+	:root .unified-header .mode-switch {
+		font-size: calc(var(--jts-type-mode, 9px) - 1px) !important;
+	}
+}
+@media (min-width: 1025px) {
+	:root .unified-header,
+	:root .unified-header .header-brand,
+	:root .unified-header .menu-toggle,
+	:root .unified-header .header-shop,
+	:root .unified-header .header-cart {
+		font-size: calc(var(--jts-type-header, 13px) * 1.5) !important;
+	}
+	:root .unified-header .mode-switch {
+		font-size: calc(var(--jts-type-mode, 9px) * 1.5) !important;
+	}
+	.unified-header {
+		grid-template-columns: auto minmax(0, 1fr) auto;
+		gap: 20px;
+	}
+	.unified-header .header-brand {
+		white-space: normal;
+		line-height: 1.2;
+		min-width: 0;
+	}
+	.header-controls {
+		gap: 18px;
+	}
+}
+@media (min-width: 1025px) and (max-width: 1100px) {
+	:root .unified-header,
+	:root .unified-header .header-brand,
+	:root .unified-header .menu-toggle,
+	:root .unified-header .header-shop,
+	:root .unified-header .header-cart {
+		font-size: calc((var(--jts-type-header, 13px) - 2px) * 1.5) !important;
+	}
+	:root .unified-header .mode-switch {
+		font-size: calc((var(--jts-type-mode, 9px) - 1px) * 1.5) !important;
+	}
+}

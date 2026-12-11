@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<ruleset name="Jahson Theme">
+ <description>WordPress coding and escaping conventions for the installable theme.</description>
+ <file>blocks</file><file>functions.php</file><file>inc</file><file>templates</file><file>woocommerce</file>
+ <file>header.php</file><file>footer.php</file><file>front-page.php</file><file>page.php</file><file>single.php</file><file>index.php</file><file>404.php</file><file>woocommerce.php</file>
+ <arg name="extensions" value="php"/><arg value="sp"/>
+ <config name="testVersion" value="8.1-"/>
+ <rule ref="WordPress-Core"/>
+ <rule ref="WordPress.Security.EscapeOutput">
+ <properties><property name="customEscapingFunctions" type="array">
+ <element value="jts_arrow"/><element value="jts_localize"/><element value="jts_product_card"/><element value="jts_events_shortcode"/><element value="get_the_password_form"/><element value="jts_blog_markup"/><element value="jts_shop_markup"/><element value="paginate_links"/>
+ </property></properties></rule>
+<rule ref="Universal.Operators.DisallowShortTernary.Found"><severity>0</severity></rule>
+<rule ref="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed"><severity>0</severity></rule>
+ <rule ref="WordPress.NamingConventions.PrefixAllGlobals"><properties><property name="prefixes" type="array"><element value="jts"/></property></properties></rule>
+</ruleset>

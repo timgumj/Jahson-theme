@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.ttf binary
+assets/*.css linguist-generated=true
+assets/*.js linguist-generated=true

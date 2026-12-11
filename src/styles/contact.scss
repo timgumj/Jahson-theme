@@ -1,0 +1,174 @@
+.contact-page {
+	overflow-x: hidden;
+}
+.contact-hero {
+	padding: 40px 3vw 100px;
+}
+.contact-hero > h1 {
+	font-family: 'GT CB';
+	font-size: 23vw;
+	line-height: 0.82;
+	letter-spacing: -0.04em;
+	filter: url(#heading-tv-grain);
+	margin: 35px 0 70px;
+}
+.contact-layout {
+	display: grid;
+	grid-template-columns: 1.25fr 1fr;
+	gap: 7vw;
+	align-items: start;
+}
+.contact-copy {
+	padding-top: 20px;
+	min-width: 0;
+}
+.contact-invitation {
+	font-family: 'GT CB';
+	font-size: clamp(50px, 6vw, 100px);
+	line-height: 0.95;
+	margin: 0 0 70px;
+}
+.contact-label {
+	color: #aaa;
+	margin-bottom: 18px;
+}
+.contact-email {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 25px;
+	border-bottom: 1px solid currentColor;
+	padding-bottom: 25px;
+	font-size: clamp(18px, 2.2vw, 36px);
+	line-height: 1.4;
+	overflow-wrap: anywhere;
+}
+.contact-email .arrow {
+	width: 35px;
+	height: 35px;
+	flex-shrink: 0;
+}
+.contact-follow {
+	margin-top: 85px;
+}
+.contact-follow > p {
+	color: #aaa;
+	margin-bottom: 25px;
+}
+.contact-socials {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 0 30px;
+}
+.contact-socials a {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 15px;
+	padding: 17px 0;
+	border-bottom: 1px solid #444;
+}
+.contact-socials .arrow {
+	height: 13px;
+	width: 13px;
+}
+.contact-photo {
+	margin: 0;
+	position: relative;
+}
+.contact-photo img {
+	display: block;
+	width: 100%;
+	height: 650px;
+	max-height: 80svh;
+	object-fit: cover;
+	object-position: center top;
+	filter: grayscale(1);
+}
+.contact-photo figcaption {
+	margin-top: 15px;
+	color: #aaa;
+}
+.contact-newsletter {
+	padding: 100px 3vw 120px;
+	border-top: 1px solid #444;
+	display: grid;
+	grid-template-columns: 1.25fr 1fr;
+	gap: 7vw;
+	align-items: center;
+}
+.contact-newsletter h2 {
+	font-family: 'GT CB';
+	font-size: 12vw;
+	line-height: 0.86;
+	letter-spacing: -0.025em;
+	filter: url(#heading-tv-grain);
+	margin-top: 35px;
+}
+.newsletter-copy > p {
+	font-size: clamp(20px, 2vw, 32px);
+	line-height: 1.5;
+	max-width: 500px;
+	margin-bottom: 40px;
+}
+.newsletter-copy .commerce-button {
+	max-width: 100%;
+}
+.contact-email:hover .arrow,
+.contact-socials a:hover .arrow {
+	transform: translate(3px, -3px);
+	transition: transform 0.2s;
+}
+@media (max-width: 700px) {
+	.contact-hero {
+		padding: 25px 5vw 65px;
+	}
+	.contact-hero > h1 {
+		margin: 30px 0 45px;
+		font-size: 23vw;
+	}
+	.contact-layout {
+		grid-template-columns: 1fr;
+		gap: 45px;
+	}
+	.contact-copy {
+		padding: 0;
+	}
+	.contact-invitation {
+		font-size: 15vw;
+		margin-bottom: 40px;
+	}
+	.contact-email {
+		font-size: 4.7vw;
+		gap: 15px;
+		padding-bottom: 20px;
+	}
+	.contact-email .arrow {
+		width: 25px;
+		height: 25px;
+	}
+	.contact-follow {
+		margin-top: 45px;
+	}
+	.contact-socials {
+		gap: 0 25px;
+	}
+	.contact-socials a {
+		font-size: 10px;
+	}
+	.contact-photo img {
+		height: 110vw;
+		max-height: 650px;
+	}
+	.contact-newsletter {
+		padding: 65px 5vw 80px;
+		grid-template-columns: 1fr;
+		gap: 35px;
+	}
+	.contact-newsletter h2 {
+		font-size: 22vw;
+	}
+	.newsletter-copy > p {
+		font-size: 20px;
+	}
+}

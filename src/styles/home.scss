@@ -1,0 +1,21 @@
+.live-scene {
+	height: 85vh;
+	min-height: 540px;
+	position: relative;
+	background: url(feel-it.jpg) center/cover;
+}
+video.show-image {
+	object-fit: cover;
+	pointer-events: none;
+}
+video.show-image::-webkit-media-controls,
+video.show-image::-webkit-media-controls-enclosure,
+video.show-image::-webkit-media-controls-panel,
+video.show-image::-webkit-media-controls-start-playback-button,
+video.show-image::-webkit-media-controls-overlay-play-button {
+	display: none !important;
+	-webkit-appearance: none !important;
+}
+.statement {
+	margin-top: 40px;
+}

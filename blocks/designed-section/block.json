@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "jts/designed-section",
+	"title": "Jahson Designed Section",
+	"category": "design",
+	"icon": "layout",
+	"description": "An editorial section with editable text and media, preserving its SVG and responsive layout.",
+	"textdomain": "jahson-scientist",
+	"attributes": {
+		"markup": { "type": "string", "default": "" },
+		"label": { "type": "string", "default": "Designed section" }
+	},
+	"supports": { "html": false },
+	"editorScript": "jts-section-editor"
+}

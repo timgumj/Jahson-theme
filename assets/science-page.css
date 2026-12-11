@@ -1,0 +1,262 @@
+body.science-page {
+  padding-top: 0;
+  overflow-x: hidden;
+}
+
+.science-hero {
+  position: relative;
+  min-height: 820px;
+  height: 100svh;
+  max-height: 1200px;
+  isolation: isolate;
+  display: flex;
+  align-items: end;
+  padding: 135px 3vw 45px;
+}
+
+.science-hero-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: -2;
+}
+
+.science-hero:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5333333333);
+  z-index: -1;
+}
+
+.science-hero-content {
+  width: 100%;
+}
+
+.science-hero-content > p {
+  margin-bottom: 40px;
+}
+
+.science-hero h1 {
+  font-family: "GT CB";
+  font-size: 16.3vw;
+  line-height: 0.84;
+  letter-spacing: -0.035em;
+  filter: url(#heading-tv-grain);
+  margin: 0;
+}
+
+.science-hero-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.science-hero-bottom > p {
+  font-size: clamp(24px, 3vw, 46px);
+  line-height: 1.15;
+}
+
+.science-hero-bottom .commerce-button {
+  background: rgba(16, 16, 16, 0.3333333333);
+}
+
+.science-about {
+  padding: 100px 3vw 120px;
+}
+
+.science-about-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 7vw;
+  align-items: start;
+  margin-top: 70px;
+}
+
+.science-about-photo img {
+  display: block;
+  width: 100%;
+  height: 650px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.science-about-photo > p {
+  color: #aaa;
+  line-height: 1.7;
+  margin-top: 18px;
+  font-size: 9px;
+}
+
+.science-copy {
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.science-copy > p {
+  margin: 0 0 30px;
+}
+
+.science-copy .science-lead {
+  font-size: clamp(23px, 2.3vw, 35px);
+  line-height: 1.4;
+  margin-bottom: 45px;
+}
+
+.science-practice {
+  position: relative;
+  padding: 100px 3vw;
+  min-height: 800px;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.science-practice > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.science-practice:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6666666667);
+  z-index: -1;
+}
+
+.science-practice-copy {
+  width: 100%;
+}
+
+.science-practice h2 {
+  font-family: "GT CB";
+  font-size: 13.2vw;
+  line-height: 0.85;
+  letter-spacing: -0.03em;
+  margin: 45px 0;
+}
+
+.science-practice-copy > p:not(.micro) {
+  max-width: 620px;
+  font-size: clamp(20px, 2vw, 30px);
+  line-height: 1.6;
+  margin: 0 0 35px;
+}
+
+.science-featured {
+  padding: 100px 3vw 120px;
+}
+
+.science-featured h2 {
+  font-family: "GT CB";
+  font-size: 19vw;
+  line-height: 0.85;
+  margin: 60px 0;
+}
+
+.science-featured iframe {
+  display: block;
+  width: 50%;
+  aspect-ratio: 16/9;
+  height: auto;
+  border: 0;
+  margin: 70px auto 0;
+  background: #181818;
+}
+
+.science-page .contact-newsletter {
+  padding-top: 100px;
+}
+
+.science-page .section-label {
+  gap: 25px;
+  line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+  .science-hero {
+    height: 90svh;
+    min-height: 650px;
+    max-height: 900px;
+    padding: 120px 5vw 35px;
+  }
+  .science-hero-photo {
+    object-position: 60% center;
+  }
+  .science-hero h1 {
+    font-size: 16.5vw;
+  }
+  .science-hero-content > p {
+    font-size: 9px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+  }
+  .science-hero-bottom {
+    display: block;
+    margin-top: 35px;
+  }
+  .science-hero-bottom > p {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+  .science-about {
+    padding: 60px 5vw 70px;
+  }
+  .science-about-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    margin-top: 40px;
+  }
+  .science-about-photo img {
+    height: 115vw;
+    max-height: 600px;
+  }
+  .science-copy {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+  .science-copy .science-lead {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+  .science-practice {
+    padding: 65px 5vw;
+    min-height: 650px;
+  }
+  .science-practice h2 {
+    font-size: 13vw;
+    margin: 35px 0;
+  }
+  .science-practice-copy > p:not(.micro) {
+    font-size: 20px;
+  }
+  .science-featured {
+    padding: 65px 5vw 80px;
+  }
+  .science-featured h2 {
+    font-size: 20vw;
+    margin: 40px 0;
+  }
+  .science-featured iframe {
+    width: 100%;
+    margin-top: 40px;
+  }
+  .science-page .contact-newsletter {
+    padding-top: 65px;
+  }
+  .science-page .section-label {
+    font-size: 9px;
+    align-items: start;
+  }
+}

@@ -1,0 +1,14 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "jts/event-list",
+	"title": "Jahson Event List",
+	"category": "widgets",
+	"icon": "calendar-alt",
+	"description": "A live list from The Events Calendar with a configurable number of events.",
+	"textdomain": "jahson-scientist",
+	"attributes": { "limit": { "type": "number", "default": 3 } },
+	"supports": { "html": false },
+	"editorScript": "jts-event-list-editor",
+	"render": "file:./render.php"
+}

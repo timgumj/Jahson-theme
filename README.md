@@ -22,7 +22,7 @@ A bespoke artist website combining editorial typography, scroll-driven music dis
 
 Use a staging copy first. PHP 8.1+ and WordPress 6.6+ are required. Install WooCommerce, The Events Calendar and MC4WP separately for their respective features.
 
-1. Download an **installable theme ZIP** from the project's release assets, or build it using the commands below. GitHub's automatic source ZIP includes development files and is not the recommended upload package.
+1. Download the **installable-theme** artifact from a successful [Theme quality workflow run](https://github.com/timgumj/Jahson-theme/actions), extract its inner theme ZIP, or build it using the commands below. GitHub's automatic source ZIP includes development files and is not the recommended upload package.
 2. In WordPress, choose **Appearance → Themes → Add New → Upload Theme** and upload the theme ZIP. Activate it. Activation does not import content.
 3. Open **Appearance → Jahson Setup**. Assign designs to pages and review the optional import choices. Replacing existing content requires selecting the replacement checkbox; backups retain the last ten replacements.
 4. Open **Appearance → Newsletter** and choose the existing MC4WP form. The connection, audience, confirmation and delivery remain managed by MC4WP/Mailchimp.

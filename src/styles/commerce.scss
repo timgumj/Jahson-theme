@@ -1,0 +1,344 @@
+.unified-header {
+	position: relative;
+	z-index: 30;
+	display: grid;
+	grid-template-columns: 1fr auto 1fr;
+	align-items: center;
+	gap: 20px;
+	min-height: 58px;
+	padding: 14px 22px;
+	color: #f4f4ef;
+	font-size: 11px;
+}
+.unified-header button {
+	justify-self: start;
+	background: none;
+	border: 0;
+	color: inherit;
+	cursor: pointer;
+	font: inherit;
+	padding: 4px 0;
+}
+.unified-header a {
+	color: inherit;
+	text-decoration: none;
+}
+.unified-header a:hover,
+.unified-header button:hover {
+	color: #e4ff5e;
+}
+.header-brand {
+	text-align: center;
+}
+.header-shop {
+	justify-self: end;
+	display: flex;
+	gap: 9px;
+	white-space: nowrap;
+}
+.header-cart {
+	min-width: 37px;
+	text-align: center;
+}
+.hero > .unified-header {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+}
+.commerce-page {
+	overflow-x: hidden;
+}
+.product-page,
+.basket-page {
+	padding: 35px 3vw 100px;
+}
+.product-layout {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 5vw;
+	align-items: start;
+	margin-top: 25px;
+}
+.product-gallery {
+	background: #171717;
+}
+.product-gallery > img {
+	display: block;
+	width: 100%;
+	height: 650px;
+	max-height: 76svh;
+	object-fit: contain;
+}
+.product-info h1,
+.basket-page h1 {
+	font-family: 'GT CB';
+	font-size: clamp(50px, 6.3vw, 110px);
+	line-height: 0.94;
+	letter-spacing: -0.025em;
+	margin: 25px 0;
+	overflow-wrap: anywhere;
+}
+.single-price {
+	font-size: 28px;
+	margin: 30px 0;
+}
+.product-short {
+	font-size: 15px;
+	line-height: 1.65;
+}
+.product-short img {
+	max-width: 180px;
+	height: auto;
+}
+.product-short p {
+	margin-bottom: 20px;
+}
+.add-product {
+	margin-top: 40px;
+}
+.add-product > label {
+	display: block;
+	margin-bottom: 12px;
+}
+.purchase-row {
+	display: flex;
+	gap: 12px;
+}
+.purchase-row input,
+.basket-qty {
+	border: 1px solid #e4ff5e;
+	background: transparent;
+	color: #e4ff5e;
+	font-family: 'Roboto Mono';
+	border-radius: 0;
+	padding: 14px;
+	width: 75px;
+	font-size: 16px;
+}
+.commerce-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 30px;
+	color: #e4ff5e;
+	border: 1px solid #e4ff5e;
+	background: none;
+	padding: 18px 22px;
+	font-family: 'Roboto Mono';
+	font-size: 12px;
+	line-height: 1.4;
+	cursor: pointer;
+	text-decoration: none;
+	text-transform: uppercase;
+}
+.commerce-button:hover {
+	background: #e4ff5e;
+	color: #101010 !important;
+}
+.commerce-button:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+.commerce-button .arrow,
+.basket-inline .arrow {
+	width: 20px;
+	height: 20px;
+}
+.cart-feedback {
+	margin-top: 14px;
+	min-height: 20px;
+	line-height: 1.5;
+	color: #e4ff5e;
+}
+.basket-inline {
+	display: inline-flex;
+	align-items: center;
+	gap: 20px;
+	padding: 12px 0;
+}
+.product-description {
+	max-width: 850px;
+	margin: 90px auto 50px;
+	font-size: 17px;
+	line-height: 1.8;
+}
+.product-description > .micro {
+	color: #aaa;
+	margin-bottom: 30px;
+}
+.product-description p {
+	margin: 0 0 25px;
+}
+.product-description img {
+	max-width: 100%;
+	height: auto;
+}
+.product-description h2,
+.product-description h3 {
+	font-family: 'GT CB';
+	font-size: 46px;
+	line-height: 1.1;
+	margin: 35px 0 20px;
+}
+.basket-page > h1 {
+	font-size: clamp(65px, 12vw, 200px);
+	margin: 25px 0 60px;
+}
+.basket-layout {
+	display: grid;
+	grid-template-columns: 1.7fr 1fr;
+	gap: 6vw;
+	align-items: start;
+}
+.basket-row {
+	display: grid;
+	grid-template-columns: 110px 1fr auto;
+	gap: 25px;
+	align-items: start;
+	padding: 28px 0;
+	border-top: 1px solid #444;
+}
+.basket-row img {
+	width: 110px;
+	height: 120px;
+	object-fit: contain;
+	background: #191919;
+}
+.basket-name {
+	font-family: 'GT CB';
+	font-size: 30px;
+	line-height: 1.1;
+	display: block;
+	margin-bottom: 15px;
+}
+.basket-row p {
+	font-size: 12px;
+	margin: 10px 0;
+}
+.basket-controls {
+	display: flex;
+	gap: 15px;
+	align-items: center;
+}
+.basket-qty {
+	width: 65px;
+	padding: 8px;
+	font-size: 13px;
+}
+.basket-remove {
+	font: inherit;
+	font-size: 10px;
+	background: none;
+	border: 0;
+	border-bottom: 1px solid currentColor;
+	padding: 4px 0;
+	cursor: pointer;
+}
+.basket-line-total {
+	font-size: 14px;
+	white-space: nowrap;
+}
+.basket-summary {
+	border: 1px solid #555;
+	padding: 30px;
+}
+.basket-subtotal {
+	display: flex;
+	justify-content: space-between;
+	gap: 25px;
+	font-size: 20px;
+	margin: 30px 0;
+}
+.basket-summary p {
+	font-size: 12px;
+	line-height: 1.7;
+	margin: 20px 0;
+}
+.basket-summary .commerce-button {
+	width: 100%;
+}
+.basket-empty {
+	padding: 20px 0 100px;
+}
+.basket-empty p {
+	font-size: 20px;
+	margin-bottom: 35px;
+}
+.basket-notice {
+	color: #aaa;
+}
+.purchase-row .commerce-button {
+	flex: 1;
+}
+@media (max-width: 700px) {
+	.unified-header {
+		grid-template-columns: 65px 1fr 65px;
+		gap: 8px;
+		padding: 12px;
+		min-height: 65px;
+		font-size: 9px;
+	}
+	.header-brand {
+		max-width: 235px;
+		line-height: 1.5;
+		justify-self: center;
+	}
+	.header-shop {
+		gap: 4px;
+	}
+	.header-cart {
+		min-width: 25px;
+	}
+	.product-page,
+	.basket-page {
+		padding: 25px 5vw 70px;
+	}
+	.product-layout {
+		grid-template-columns: 1fr;
+		gap: 35px;
+	}
+	.product-gallery > img {
+		height: 100vw;
+		max-height: none;
+	}
+	.product-info h1 {
+		font-size: 14vw;
+	}
+	.product-description {
+		margin-top: 60px;
+		font-size: 15px;
+	}
+	.basket-layout {
+		grid-template-columns: 1fr;
+		gap: 35px;
+	}
+	.basket-row {
+		grid-template-columns: 75px 1fr;
+		gap: 18px;
+	}
+	.basket-row img {
+		width: 75px;
+		height: 90px;
+	}
+	.basket-line-total {
+		grid-column: 2;
+	}
+	.basket-name {
+		font-size: 25px;
+	}
+	.basket-summary {
+		padding: 22px;
+	}
+	.basket-page > h1 {
+		margin-bottom: 40px;
+	}
+	.commerce-button {
+		padding: 16px;
+		font-size: 11px;
+		gap: 15px;
+	}
+	.product-description h2 {
+		font-size: 36px;
+	}
+}

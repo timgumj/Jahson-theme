@@ -1,0 +1,156 @@
+/* Final component rules; retained selectors support already imported pages. */
+
+.event-copy {
+	font-size: var(--jts-description-size);
+	line-height: var(--jts-description-leading);
+}
+.event-copy :is(p, li, blockquote) {
+	font-size: inherit;
+	line-height: inherit;
+}
+.event-index .news-display {
+	margin-bottom: 0;
+}
+.event-index .event-intro {
+	margin: 4px 0 32px;
+	gap: 20px;
+}
+.event-index .event-intro > p {
+	font-size: clamp(10px, 1.2vw, 18px);
+	line-height: 1.3;
+	margin: 0;
+}
+.event-index .event-grid {
+	width: 60%;
+	margin-inline: auto;
+	gap: 51px 2.4vw;
+}
+.event-index .event-art {
+	height: 25.2vw;
+	max-height: 408px;
+}
+.event-index .event-art img {
+	object-fit: contain;
+	object-position: center;
+}
+.event-index .event-card-info {
+	padding: 16px 39px 0 0;
+}
+.event-index .event-card-info h2 {
+	font-size: clamp(22.4px, 2.8vw, 45.5px);
+	margin: 11px 0 14px;
+}
+.event-index .event-card-info > .arrow {
+	width: 27px;
+	height: 27px;
+	top: 21px;
+}
+.event-heading > .news-back {
+	margin-bottom: 0;
+}
+.event-heading > .event-status {
+	margin: 12px 0 18px;
+}
+.show-row {
+	position: relative;
+}
+.jts-event-preview {
+	display: none;
+	pointer-events: none;
+}
+@media (min-width: 1025px) and (hover: hover) and (pointer: fine) {
+	.jts-event-preview {
+		display: block;
+		position: fixed;
+		left: var(--event-preview-x, 50vw);
+		top: var(--event-preview-y, 50vh);
+		width: clamp(150px, 18vw, 280px);
+		height: clamp(150px, 18vw, 280px);
+		z-index: 1010;
+		opacity: 0;
+		transform: translateY(-50%);
+		transition: opacity 0.16s;
+		background: #101010;
+	}
+	.jts-event-preview img {
+		display: block;
+		width: 100%;
+		height: 100%;
+		object-fit: contain;
+	}
+	.show-row:hover > .jts-event-preview {
+		opacity: 1;
+	}
+}
+@media (max-width: 700px) {
+	.event-index .event-intro {
+		margin: 4px 0 26px;
+	}
+	.event-index .jts-event-filters {
+		margin-top: 14px;
+	}
+	.event-index .event-grid {
+		width: 60%;
+		gap: 33px;
+	}
+	.event-index .event-art {
+		height: 66vw;
+		max-height: 408px;
+	}
+	.event-index .event-card-info h2 {
+		font-size: 28px;
+	}
+	.event-heading > .event-status {
+		margin-top: 10px;
+	}
+	.show-list .show-row,
+	.show-row {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) minmax(80px, 0.45fr);
+		grid-template-rows: auto auto;
+		column-gap: 14px;
+		row-gap: 3px;
+		align-items: start;
+		padding: 15px 0;
+	}
+	.show-row > .event-date,
+	.show-row > span:first-child {
+		grid-column: 1;
+		grid-row: 1;
+		font-size: 10px;
+		line-height: 1.2;
+		margin: 0;
+	}
+	.show-list .show-row > .venue,
+	.show-row > .venue {
+		grid-column: 1;
+		grid-row: 2;
+		font-size: clamp(22px, 6vw, 32px);
+		line-height: 1.02;
+		margin: 0;
+	}
+	.show-row > .event-location,
+	.show-row > span:nth-child(3) {
+		grid-column: 2;
+		grid-row: 1 / span 2;
+		align-self: center;
+		font-size: 10px;
+		line-height: 1.5;
+		padding-right: 22px;
+	}
+	.show-row > .arrow {
+		position: absolute;
+		right: 0;
+		top: 50%;
+		transform: translateY(-50%);
+		width: 16px;
+		height: 16px;
+	}
+}
+.event-index .event-art img {
+	width: 100%;
+	height: 100%;
+	max-width: none;
+	object-fit: cover;
+	display: block;
+}

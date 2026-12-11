@@ -1,0 +1,17 @@
+node_modules/
+vendor/
+dist/
+coverage/
+playwright-report/
+test-results/
+.env
+.env.*
+!.env.example
+wp-config.php
+wp-content/
+*.sql
+*.sqlite
+*.sqlite3
+.DS_Store
+assets/local/
+*.log
